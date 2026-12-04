@@ -217,6 +217,9 @@ html{scroll-padding-top:104px}
 }
 @media(max-width:600px){.links{justify-content:space-between;gap:16px}}
 @media(max-width:359px){.links{gap:12px}.links a{font-size:14px}}
+@media(min-width:768px) and (max-width:959px){.pill{display:none}.links{gap:16px}}   /* 平板：页头一行放不下，先收起「曼谷节点预约中」 */
+@media(max-width:420px){.links{gap:10px}.links a{font-size:14px}}
+@media(max-width:359px){.links{gap:8px}.links a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .faqpage h1{margin-bottom:26px}
 </style>
@@ -382,7 +385,7 @@ addEventListener('DOMContentLoaded', () => {
 <body>
 <header class="nav"><div class="navin">
   <a class="brand" href="index.html" aria-label="不打烊 AI 工作站"><svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><rect x="1" y="4" width="28" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23.5" cy="10" r="2.2" fill="#ffe600" stroke="currentColor" stroke-width="1"/></svg>不打烊<span class="tag">AI 工作站</span></a>
-  <nav class="links" aria-label="页面导航"><a href="index.html#pick">选配</a><a href="index.html#connect">连接方式</a><a href="index.html#plans">方案</a><a href="index.html#rules">账号与地区</a><a href="faq.html" aria-current="page">常见问题</a></nav>
+  <nav class="links" aria-label="页面导航"><a href="index.html#pick">选配</a><a href="index.html#connect">连接方式</a><a href="index.html#plans">方案</a><a href="index.html#rules">账号与地区</a><a href="index.html#host">机主</a><a href="faq.html" aria-current="page">常见问题</a></nav>
   <span class="pill"><i class="dot" aria-hidden="true"></i>曼谷节点预约中</span>
   <a class="account-login" href="https://pay.budayangai.com/login" referrerpolicy="no-referrer">邮箱登录</a>
 </div></header>
@@ -390,15 +393,17 @@ addEventListener('DOMContentLoaded', () => {
 <section id="faq" class="band faqpage"><div class="wrap">
   <h1>常见问题</h1>
   <div class="qa">
-    <div><h3>机器放在哪里？</h3><p>曼谷数据中心的机柜里，恒温、不间断供电，有门禁和监控。不放在任何人家里。</p></div>
+    <div><h3>机器放在哪里？</h3><p>虚拟电脑在曼谷数据中心的机柜里，恒温、不间断供电，有门禁和监控。Mac mini 放在合作机主家里，机主和机器都在支持的国家或地区；机主签了协议，不登录你的账号、不看不拷你的资料，违反直接停用。</p></div>
+    <div><h3>Mac mini 能用来做什么？</h3><p>按 Apple 的 macOS 许可，出租的 Mac 只能用来做软件开发：写程序、从源码编译、开发过程中的自动测试，以及跑这些要用的开发工具，比如 Claude Code。每次至少租 24 小时，租期内只给你一个人或你一家公司用。签约时你要同意 Apple 的 macOS 许可协议。只想上网、处理文书，选虚拟电脑。</p></div>
     <div><h3>第一次怎么登录？</h3><p>签约后给你机器编号、首次密码和 RustDesk 安装链接。第一次登录后你自己改密码。</p></div>
-    <div><h3>能装什么软件？</h3><p>管理员权限归你，装什么由你。我们预装常用的智能体环境：终端工具、浏览器自动化、Claude Code、Codex 等，账号你自己登录。</p></div>
-    <div><h3>数据安全吗？</h3><p>这台机器只给你用，管理员密码由你设置。远程画面全程端到端加密，中转服务器只转发看不懂的密文。运维只在你同意时登录，每次都有记录；交机时也可以让我们停用运维账号，之后只有你进得去。每台机器在网络上互相隔离，退租时连同硬盘整台删除，数据无法恢复。</p></div>
-    <div><h3>断电、死机或出故障怎么办？</h3><p>机房有不间断供电，机器离线会自动告警。出故障免费修复或换一台，期间不计服务天数。</p></div>
-    <div><h3>怎么付款？能退吗？</h3><p>全部用 USDT 结算，目前走 BSC（BEP-20）网络：顾问发你一条付款链接，上面有金额、网络和收款地址，转账到账后系统自动确认，收款地址同时写在合同里。目前只有月付：每月 570 USDT，按月预付，含一个 Claude Ultra 账号的代付。已付的月费一律不退款；不续费，下个月就停。签约主体、发票和税费以合同为准。</p></div>
-    <div><h3>Claude 能代付吗？</h3><p>月费里已经含一个 Claude Ultra 账号的代付。只代付，不代开：账号用你本人的邮箱注册、在你名下，我们替你付官方月费，你用 USDT 跟我们结算。你的密码我们不碰，账号不共享、不转借。</p></div>
-    <div><h3>可以先试一台吗？</h3><p>可以。顾问可以先给你开 3 天免费体验：同样核对常驻地，不含 Claude Ultra 代付（用你自己的 Claude 账号），每人一次。满意就在「我的工作站」付 570 USDT 转正式，从付款那天算一个月，还是同一台机器。不续就到期收回。已付的月费不退款。</p></div>
-    <div><h3>其他城市可以吗？</h3><p>新加坡、吉隆坡满 10 台就开新节点，可以先把方案发给顾问登记意向。</p></div>
+    <div><h3>能装什么软件？</h3><p>虚拟电脑的管理员权限归你，装什么由你；我们预装常用的智能体环境：终端工具、浏览器自动化、Claude Code、Codex 等，账号你自己登录。Mac mini 上你用的是标准账户，不是管理员，要管理员密码才能装的软件装不了。</p></div>
+    <div><h3>数据安全吗？</h3><p>这台机器只给你用。远程画面全程端到端加密，中转服务器只转发看不懂的密文。虚拟电脑的管理员密码由你设置；运维只在你同意时登录，每次都有记录；交机时也可以让我们停用运维账号，之后只有你进得去；每台在网络上互相隔离。Mac mini 的机主签了协议，不登录你的账号、不看不拷你的资料。租约结束先替你保留资料 7 天，这几天还能登录拷走；到期虚拟电脑连同硬盘整台删除，数据无法恢复，Mac mini 自动删掉你的账号和里面的资料，再换给下一个客户。</p></div>
+    <div><h3>断电、死机或出故障怎么办？</h3><p>虚拟电脑所在的机房有不间断供电。机器离线会自动告警。出故障免费修复或换一台，期间不计服务天数。</p></div>
+    <div><h3>怎么付款？能退吗？</h3><p>全部用 USDT 结算，目前走 BSC（BEP-20）网络：顾问发你一条付款链接，上面有金额、网络和收款地址，转账到账后系统自动确认，收款地址同时写在合同里。目前只有月付，按月预付：虚拟电脑 570、Mac mini + 代付 499、Mac mini 169、只要代付 399（USDT / 月）。已付的月费一律不退款；不续费，下个月就停。签约主体、发票和税费以合同为准。</p></div>
+    <div><h3>Claude 能代付吗？</h3><p>能。虚拟电脑、Mac mini + 代付的月费里已经含一个 Claude Ultra 账号的代付；不要电脑的，可以只要代付，每个账号每月 399 USDT。只代付，不代开：账号用你本人的邮箱注册、在你名下，我们替你付官方月费，你用 USDT 跟我们结算。你的密码我们不碰，账号不共享、不转借。</p></div>
+    <div><h3>可以先试一台吗？</h3><p>虚拟电脑可以。顾问可以先给你开 3 天免费体验：同样核对常驻地，不含 Claude Ultra 代付（用你自己的 Claude 账号），每人一次。满意就在「我的工作站」付 570 USDT 转正式，从付款那天算一个月，还是同一台机器。不续就到期收回。已付的月费不退款。Mac mini 和只要代付没有免费体验。</p></div>
+    <div><h3>其他城市可以吗？</h3><p>虚拟电脑：新加坡、吉隆坡满 10 台就开新节点，可以先把方案发给顾问登记意向。Mac mini 由各地的合作机主提供，在哪个国家或地区，下单前问顾问。</p></div>
+    <div><h3>我有 Mac mini，可以接进来吗？</h3><p>可以。每台每租出一个月你记 80 USDT，每户最多 2 台，你和机器都要在支持的国家或地区。到<a href="https://pay.budayangai.com/host" referrerpolicy="no-referrer">机主页</a>登记，照提示把一行命令粘进 Mac 的「终端」，审核通过就上架。</p></div>
   </div>
 </div></section>
 
@@ -408,7 +413,7 @@ addEventListener('DOMContentLoaded', () => {
 </div></section>
 </main>
 <footer class="band foot"><div class="wrap">
-  <p>Claude、ChatGPT、RustDesk、TeamViewer 等名称属于各自的公司。本服务与这些公司没有关联。</p>
+  <p>Claude、ChatGPT、Mac mini、macOS、RustDesk、TeamViewer 等名称属于各自的公司。本服务与这些公司没有关联。</p>
 </div></footer>
 </body>
 </html>
