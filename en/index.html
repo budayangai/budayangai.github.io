@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en" class="dc" data-theme="dark">
+<head>
+<meta charset="utf-8"><script>(function(){var K='bdy_lang',en=location.pathname.indexOf('/en/')===0,s=null;try{s=localStorage.getItem(K)}catch(e){}var b=/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent);var l=((navigator.languages&&navigator.languages[0])||navigator.language||'zh').toLowerCase();var want=s||(b?null:(l.indexOf('zh')===0?'zh':'en'));if(!en&&want==='en')location.replace('/en'+(location.pathname==='/index.html'?'/':location.pathname)+location.search+location.hash);else if(en&&s==='zh')location.replace((location.pathname.replace(/^\/en(\/index\.html)?/,'')||'/')+location.search+location.hash);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lang');if(a)try{localStorage.setItem(K,a.getAttribute('hreflang')==='en'?'en':'zh')}catch(x){}})})();</script><link rel="alternate" hreflang="zh-CN" href="https://budayangai.com/"><link rel="alternate" hreflang="en" href="https://budayangai.com/en/"><link rel="alternate" hreflang="x-default" href="https://budayangai.com/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budayang AI Workstation</title>
+<meta name="description" content="A dedicated AI workstation that keeps your AI agents running 24/7: a Virtual PC in a Bangkok data center for 570 USDT a month (Claude Ultra billing included), a Mac mini at a partner host&#39;s home from 169 USDT a month, or Claude Ultra billing only for 399 USDT a month. Paid in USDT.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://budayangai.com/en/">
+<meta property="og:title" content="Budayang AI Workstation: a dedicated Virtual PC or Mac mini that keeps your AI agents running 24/7">
+<meta property="og:description" content="One machine per person, never shared. Bangkok Virtual PC: 570 USDT a month (Claude Ultra billing included). Mac mini: from 169 USDT a month. Claude billing only: 399 USDT a month. Paid in USDT.">
+<meta property="og:image" content="https://budayangai.com/og-en.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0c0f">
+<meta name="version" content="v18 2026-12-05">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161615);--ink:light-dark(#111,#f1f1ec);--mute:light-dark(#595954,#a9a9a2);--plane:light-dark(#efefeb,#232321);--con:light-dark(#d8d8d4,#3b3b38);--rule:light-dark(#111,#d8d8d4);--warn:light-dark(#b3001b,#ff8f8f);--y:#ffe600;--led:#3ddc84;--pi:#f3f3ee;--pm:#a3a8ad;--p0:#1e2125;--p1:#121417}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1.5px solid var(--rule);padding:0 max(5vw,16px)}
+.navin{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;min-height:60px}
+.brand{flex:none;display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}.brand .tag{margin-left:-3px;font-weight:500;font-size:15px;color:var(--mute)}
+.links{display:flex;gap:22px;margin-left:auto;overflow-x:auto}
+.links a{flex:none;text-decoration:none;font-size:15px;padding:12px 0}
+.links a:hover{text-decoration:underline}
+.pill{flex:none;display:flex;align-items:center;gap:8px;border:1.5px solid var(--rule);border-radius:999px;padding:3px 12px;font-size:14px}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--led);animation:pulse 2.2s ease-out infinite}
+h1{font-size:clamp(32px,4.4vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.02em;margin:0 0 22px;text-wrap:balance}
+h3{font-size:18px;line-height:1.3;margin:0 0 6px}
+.lead{font-size:17px;max-width:60ch;margin:0;color:var(--mute)}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,3vw,44px);margin-top:28px;align-items:start}
+.ctl{container-type:inline-size}
+.side{display:grid;gap:16px}
+.lab{font-weight:700;font-size:15px;margin:0 0 8px}
+.pre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 24px}
+@container (max-width:620px){.pre{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pre button{display:block;text-align:left;min-height:58px;padding:9px 12px;border:1.5px solid var(--rule);border-radius:12px;background:var(--bg);cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.pre button:hover{background:var(--plane)}
+.pre button:active{transform:scale(.97)}
+.pre b{display:block;font-size:15px}
+.pre small{display:block;font-size:13px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pre button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pre button[aria-pressed=true] small{color:inherit;opacity:.78}
+fieldset{border:0;margin:0 0 20px;padding:0}
+legend{font-weight:700;font-size:15px;padding:0;margin-bottom:8px}
+.opts{display:grid;gap:8px}
+.o2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.o4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.opt span{display:block;height:100%;min-height:44px;border:1.5px solid var(--con);border-radius:10px;padding:10px 12px;background:var(--bg);transition:border-color .2s,box-shadow .2s,background .2s}
+.opt:hover span{background:var(--plane)}
+.opt b{display:block;font-size:15px}
+.opt small{display:block;font-size:13px;color:var(--mute);line-height:1.45}
+.opt .pr{color:var(--ink);white-space:nowrap;margin-top:3px}
+.opt input:checked+span{border-color:var(--rule);box-shadow:inset 0 0 0 1.5px var(--rule)}
+.opt input:focus-visible+span{outline:2px solid var(--ink);outline-offset:3px}
+.pre button:focus-visible,.qty button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.qty{display:flex;align-items:center;gap:10px}
+.qty button{width:44px;height:44px;border:1.5px solid var(--rule);border-radius:10px;background:var(--bg);font-size:22px;line-height:1;cursor:pointer;transition:transform .12s}
+.qty button:active{transform:scale(.92)}
+.qty input{width:76px;height:44px;text-align:center;font:inherit;font-size:18px;border:1.5px solid var(--con);border-radius:10px;background:var(--bg);color:var(--ink)}
+.note{font-size:14px;color:var(--mute);margin:8px 0 0}
+.fig{position:relative;min-height:330px;border-radius:14px;overflow:hidden;color:var(--pi);background:linear-gradient(180deg,var(--p0),var(--p1));box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);container-type:inline-size}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.figtxt{position:absolute;left:20px;top:18px;right:20px;pointer-events:none}
+.figtxt small{display:block;font-size:14px;color:var(--pm)}
+.figtxt b{display:block;font-size:clamp(34px,11cqi,52px);line-height:1.08;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cur{font-size:.42em;letter-spacing:0;font-weight:700}
+@container (min-width:520px){.figtxt{right:auto;width:calc(55% - 36px)}.figtxt b{font-size:clamp(32px,8cqi,50px)}}
+.figtxt p{margin:6px 0 0;font-size:15px}
+.figtxt p+p{margin-top:2px;font-size:14px;color:var(--pm)}
+.figtxt .live{display:flex;align-items:center;gap:8px;margin-top:12px;font-variant-numeric:tabular-nums}
+#rack text{paint-order:stroke;stroke:var(--p1);stroke-width:4px;font-family:inherit}
+.frame{fill:#0d0f11;stroke:#4a5056;stroke-width:1.4}
+.rail{fill:#2a2e33}
+.unit{fill:#1f2327;stroke:#4a5056;stroke-width:1}
+.port{fill:#3a3f45}
+.act{fill:var(--led);animation:blink var(--d) steps(1,end) var(--o) infinite}
+.act.amb{fill:#ffb020}
+.shelf{fill:#4a5056}
+.mini.empty{fill:none;stroke:#5b626b;stroke-width:1.1;stroke-dasharray:4 3}
+.mine{fill:var(--y);stroke:#111;stroke-width:1.2}
+.led{fill:#0f7a3f;animation:blink var(--d) steps(1,end) var(--o) infinite}
+.sweep{animation:sweep 7s linear infinite}
+.new{animation:slide .5s cubic-bezier(.2,.9,.3,1.3) both}
+.key{font-size:16px;font-weight:700;fill:var(--pi)}
+.cap{font-size:13px;fill:var(--pm)}
+.res{border:1.5px solid var(--rule);border-radius:14px;padding:18px}
+.lines{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:15px}
+.lines td{padding:7px 0;border-bottom:1px solid var(--con);vertical-align:top}
+.lines td:last-child{text-align:right;white-space:nowrap;padding-left:14px;font-variant-numeric:tabular-nums}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.55;padding:8px;margin:0 -8px;border-radius:10px;cursor:pointer}
+.agree input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--ink)}
+.agree.shake{animation:shake .45s ease-out;background:color-mix(in srgb,var(--y) 32%,transparent)}
+.err{color:var(--warn);font-size:14px;margin:4px 0 0}
+.go{display:block;width:100%;min-height:52px;margin-top:12px;padding:14px;border:1.5px solid #111;border-radius:12px;background:var(--y);color:#111;font-weight:700;font-size:17px;text-align:center;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.go:hover{transform:translateY(-1px);box-shadow:0 3px 0 #111}
+.go:active{transform:translateY(1px);box-shadow:none}
+.go:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.go[hidden]{display:none}
+a.go2{display:flex;align-items:center;justify-content:center;color:inherit;text-decoration:none}
+.go2[hidden]{display:none}
+.go2{display:block;width:100%;min-height:44px;margin-top:8px;border:1.5px solid var(--rule);border-radius:12px;background:var(--bg);font-weight:700;cursor:pointer}
+.fine{font-size:13px;color:var(--mute);margin:12px 0 0}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative}
+.steps ol::before{content:"";position:absolute;top:14px;left:8px;right:8px;height:3px;background:var(--rule)}
+.steps ol::after{content:"";position:absolute;top:13px;left:8px;width:72px;height:5px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--y),transparent);animation:run 7s linear infinite}
+.steps li{position:relative;padding-top:40px}
+.steps li::before{content:"";position:absolute;top:6px;left:0;width:19px;height:19px;border-radius:50%;background:var(--bg);border:3px solid var(--rule)}
+.steps li:first-child::before{background:var(--y)}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps p{margin:0;color:var(--mute);max-width:34ch}
+.conn{background:var(--plane)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,56px)}
+.cols3>div{border-top:3px solid var(--rule);padding-top:14px}
+.cols3 p{margin:0;max-width:44ch}
+.cols3.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ico{display:block;width:120px;height:72px;margin:0 0 10px}
+.ico .scr{fill:var(--bg);stroke:var(--ink);stroke-width:1.6}
+.ico .stand{fill:var(--ink)}
+.ico .ln{fill:var(--con)}
+.ico .cursor{fill:var(--ink);stroke:var(--bg);stroke-width:1;animation:roam 6s ease-in-out infinite}
+.ico .wire{fill:none;stroke:var(--mute);stroke-width:1.6;stroke-dasharray:3 3}
+.ico .pkt{fill:var(--ink);animation:hop 1.8s ease-in-out infinite}
+.ico .term{fill:#17191c}
+.ico .tb{fill:#4a5056}
+.ico .tt{font:600 14px ui-monospace,Menlo,Consolas,monospace;fill:#f3f3ee}
+.ico .caret{fill:var(--y);animation:caret 1.1s steps(1,end) infinite}
+.scroll{overflow-x:auto}
+.plans{width:100%;border-collapse:collapse;font-size:15px}
+.plans th,.plans td{text-align:left;padding:13px 12px 13px 0;border-bottom:1px solid var(--con);vertical-align:top}
+.plans th{font-size:14px;font-weight:500;color:var(--mute);border-bottom:1.5px solid var(--rule)}
+.plans .num{text-align:right;white-space:nowrap;font-weight:700;padding-right:0}
+.incl{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:15px}
+.incl li{display:flex;gap:8px;align-items:baseline}
+.incl li::before{content:"";flex:none;width:9px;height:9px;background:var(--rule)}
+.rules{background:var(--plane)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,4vw,64px)}
+.cols p{margin:0;max-width:62ch}
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(22px,4vw,64px)}
+.qa p{margin:0;color:var(--mute);max-width:62ch}
+.cta .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;border-top:3px solid var(--rule);padding-top:30px}
+.cta h2{margin-bottom:8px}
+.cta a{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;transition:transform .15s}
+.cta a:hover{transform:translateY(-1px)}
+.foot{font-size:14px;color:var(--mute);border-top:1px solid var(--con)}
+.foot p{margin:4px 0;max-width:80ch}
+.bar{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);z-index:9;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+.sheet{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:16px;background:color-mix(in srgb,#000 45%,transparent)}
+.sheet[hidden]{display:none}
+.sheet>div{width:min(560px,100%);background:var(--bg);border-radius:14px;padding:18px}
+.sheet textarea{width:100%;height:280px;font:inherit;font-size:15px;padding:10px;border:1.5px solid var(--con);border-radius:10px;background:var(--bg);color:var(--ink)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(61,220,132,.55)}100%{box-shadow:0 0 0 9px rgba(61,220,132,0)}}
+@keyframes blink{0%{opacity:1}38%{opacity:.2}46%{opacity:1}71%{opacity:.35}77%{opacity:1}}
+@keyframes sweep{0%{transform:translateY(0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translateY(var(--h));opacity:0}}
+@keyframes slide{from{transform:translateX(12px);opacity:0}to{transform:none;opacity:1}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@keyframes roam{0%,100%{transform:translate(74px,14px)}35%{transform:translate(28px,34px)}65%{transform:translate(90px,38px)}}
+@keyframes hop{0%{transform:translate(48px,33px);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translate(70px,25px);opacity:0}}
+@keyframes caret{50%{opacity:0}}
+@keyframes run{from{left:8px}to{left:calc(100% - 80px)}}
+@keyframes runv{from{top:10px}to{top:calc(100% - 80px)}}
+@media(min-width:900px){.side{position:sticky;top:76px}}
+@media(max-width:899px){
+.tool{display:flex;flex-direction:column;align-items:stretch}
+.side{display:contents}
+.fig{order:1}
+.ctl{order:2}
+.res{order:3}
+.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--bg);border-top:1.5px solid var(--rule)}
+.bar b{display:block;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar small{display:block;font-size:13px;color:var(--mute)}
+.bar button{flex:none;min-height:46px;padding:0 22px;border:1.5px solid #111;border-radius:10px;background:var(--y);color:#111;font-weight:700;white-space:nowrap;cursor:pointer}
+body{padding-bottom:78px}
+}
+@media(max-width:600px){
+.fig{min-height:430px}
+.pill{display:none}
+.links{gap:16px}
+.o4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps ol{grid-template-columns:minmax(0,1fr);gap:20px}
+.steps ol::before{top:10px;bottom:10px;left:8px;right:auto;width:3px;height:auto}
+.steps li{padding:0 0 0 36px}
+.steps li::before{top:2px}
+.steps ol::after{top:10px;left:7px;width:5px;height:72px;background:linear-gradient(180deg,transparent,var(--y),transparent);animation-name:runv}
+.cols,.cols3,.cols3.two,.qa{grid-template-columns:minmax(0,1fr)}
+.plans{font-size:14px}
+.stack thead{display:none}
+.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--con)}
+.stack td{display:flex;justify-content:space-between;gap:14px;border:0;padding:3px 0;text-align:right}
+.stack td::before{content:attr(data-l);flex:none;color:var(--mute);text-align:left}
+}
+.promo{background:#0c0c0b}
+.promo-in{max-width:1240px;margin:0 auto}
+.pv{position:relative;background:#0c0c0b}
+.pv video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#0c0c0b}
+.snd{position:absolute;right:12px;top:12px;min-height:42px;padding:0 16px;border:1.5px solid #111;border-radius:999px;background:var(--y);color:#111;font-weight:700;font-size:14px;cursor:pointer}
+.pt{display:none}
+.pt .go{display:inline-flex;align-items:center;justify-content:center;width:auto;padding:0 28px;margin:0}
+.pt-go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px}
+.pt-faq{font-weight:500}
+@media(min-width:768px){
+.promo{background:none;padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.promo-in{display:flex;align-items:center;justify-content:space-between;gap:clamp(28px,5vw,72px)}
+.pv{flex:none;height:min(78vh,760px);aspect-ratio:9/16;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1.5px var(--con)}
+.pv video{width:100%;height:100%}
+.pt{display:block;max-width:36ch;order:-1}
+}
+@media(min-width:900px){                                     /* 跟下面选配区用同一套两栏：文字对齐标题左边，视频右边对齐报价卡右边 */
+.promo-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,3vw,44px)}
+.pt{grid-column:1;grid-row:1}
+.pv{grid-column:2;grid-row:1;justify-self:end}
+}
+@media(max-width:767px){.ctl{order:1}.fig{order:2}.res{order:3}}   /* 手机：深色视频下面先接浅色的选项，深色报价卡放到选完之后 */
+@media(max-width:899px){.bar{transition:transform .25s ease}body.promo-on .bar{transform:translateY(110%)}}
+@media(max-width:767px){
+.navin{flex-wrap:wrap;column-gap:16px;row-gap:0;min-height:0}
+.brand{min-height:52px}
+.pill{margin-left:auto}
+.links{order:3;flex:1 0 100%;margin-left:0;gap:28px}
+.links a{padding:2px 0 12px}
+html{scroll-padding-top:104px}
+}
+@media(max-width:600px){.links{justify-content:space-between;gap:16px}}
+@media(max-width:359px){.links{gap:12px}.links a{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style id="dc">
+/* 机房版（v14 预览）—— 整页是一个机柜：两边是带方孔的立柱，每一段是装在柜里的一台设备面板（四角螺丝）；
+   页头下面那条黄色走线槽就是机房顶上的光纤槽；绿灯 = 在线 / 包含，黄灯 = 你的 / 你选中的。只给有意义的东西亮灯。 */
+:root.dc{color-scheme:dark;--bg:#0a0c0f;--ink:#dbe6ee;--mute:#8594a2;--plane:#11161b;--con:#25303a;--rule:#3a4756;--warn:#ff9a9a;
+  --y:#ffe600;--led:#3ddc84;--amb:#ffb020;--face:#141a20;--face2:#0f1418;--edge:#2b3540;--hole:#05070a;
+  --p0:#151b21;--p1:#0b0f13;--pi:#e6eef4;--pm:#8d9aa7;
+  --screw:radial-gradient(circle,#9aa6b2 0 1.1px,#5a6672 1.5px 2.5px,#0b0e12 3px 3.8px,transparent 4.2px);
+  --screws:var(--screw) left top/10px 10px no-repeat,var(--screw) right top/10px 10px no-repeat,var(--screw) left bottom/10px 10px no-repeat,var(--screw) right bottom/10px 10px no-repeat}
+.dc body{font-family:"Barlow Semi Condensed","Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:linear-gradient(180deg,rgba(130,190,240,.07),rgba(130,190,240,0) 520px),var(--bg)}
+.dc h1,.dc h2{font-weight:700;letter-spacing:-.01em}
+.dc h1{font-size:clamp(32px,4.2vw,50px)}
+
+/* 页头：设备顶板 + 光纤槽 */
+.dc .nav{background:rgba(10,12,15,.94);border-bottom:1px solid #1c242c;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.dc .nav::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:6px;pointer-events:none;
+  background:linear-gradient(90deg,rgba(255,255,255,0) calc(100% - 130px),rgba(255,255,255,.95) calc(100% - 64px),rgba(255,255,255,0)) 0 0/900px 100% repeat-x,
+    linear-gradient(90deg,rgba(255,255,255,0) calc(100% - 80px),rgba(255,255,255,.85) calc(100% - 40px),rgba(255,255,255,0)) 0 0/1300px 100% repeat-x,
+    linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,0) 2px),repeating-linear-gradient(90deg,#ffe600 0 178px,#a89600 178px 180px);
+  box-shadow:0 3px 10px rgba(0,0,0,.55);animation:dcfiber 5.2s linear infinite}
+.dc .pill{border:1px solid var(--edge);background:#0e1317;border-radius:4px}
+.dc .brand svg circle{fill:var(--y)}
+
+/* 机柜立柱：只在宽屏出现，立在内容两边，方孔一 U 三个 */
+@media(min-width:1100px){
+  .dc main{position:relative}
+  .dc main::before,.dc main::after{content:"";position:absolute;top:0;bottom:0;width:26px;pointer-events:none;border-left:1px solid #2a333c;border-right:1px solid #05070a;
+    background:repeating-linear-gradient(180deg,var(--hole) 0 9px,transparent 9px 15px) center 18px/9px 100% no-repeat,linear-gradient(90deg,#11161b,#1d252d 50%,#11161b)}
+  .dc main::before{left:max(8px,calc(50% - 664px))}
+  .dc main::after{right:max(8px,calc(50% - 664px))}
+}
+
+/* 每一段 = 一台装在柜里的设备：钢面板 + 四角螺丝；段与段之间只隔一条缝 */
+.dc .band{padding-block:clamp(9px,1.2vw,16px)}
+.dc .conn,.dc .rules{background:none}
+.dc .band>.wrap{position:relative;background:linear-gradient(180deg,var(--face),var(--face2));border:1px solid var(--edge);border-radius:4px;
+  padding:clamp(22px,3.2vw,44px) clamp(18px,3.4vw,52px);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 16px 40px rgba(0,0,0,.35)}
+.dc .band>.wrap::before{content:"";position:absolute;inset:7px;pointer-events:none;background:var(--screws)}
+
+/* 宣传片：电脑上是一台显示器单元；手机上照旧全宽（不加框，不留黑边） */
+.dc .promo{background:var(--bg)}
+.dc .pv{background:#000}
+@media(min-width:768px){
+  .dc .promo{padding-top:clamp(18px,2vw,28px);padding-bottom:clamp(9px,1.2vw,16px)}
+  .dc .promo-in::before{content:"";position:absolute;inset:7px;pointer-events:none;background:var(--screws)}
+  .dc .promo-in{position:relative;background:linear-gradient(180deg,var(--face),var(--face2));border:1px solid var(--edge);border-radius:4px;
+    padding:clamp(22px,3vw,40px) clamp(18px,3.4vw,52px);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 16px 40px rgba(0,0,0,.35)}
+  .dc .pv{border-radius:6px;box-shadow:0 0 0 1px #2f3a45,0 0 0 7px #07090b,0 0 0 8px #232c35}
+}
+
+/* 选项 = 硬盘仓：深色钢面 + 右上角一颗灯；选中的灯亮黄色 */
+.dc .opt span,.dc .pre button{position:relative;background:linear-gradient(180deg,#171e25,#10161b);border:1px solid #2b3540;border-radius:3px;color:var(--ink);padding-right:30px}
+.dc .opt:hover span,.dc .pre button:hover{background:linear-gradient(180deg,#1b232b,#131a20)}
+.dc .opt span::after,.dc .pre button::after{content:"";position:absolute;top:11px;right:11px;width:7px;height:7px;border-radius:50%;background:#243039;box-shadow:inset 0 0 0 1px #0a0d10}
+.dc .opt input:checked+span{border-color:rgba(255,230,0,.8);box-shadow:inset 0 0 0 1px rgba(255,230,0,.35)}
+.dc .opt input:checked+span::after,.dc .pre button[aria-pressed=true]::after{background:var(--y);box-shadow:0 0 0 1px #6b6100,0 0 10px rgba(255,230,0,.85)}
+.dc .pre button[aria-pressed=true]{background:linear-gradient(180deg,#1e262e,#151c22);color:var(--ink);border-color:rgba(255,230,0,.8)}
+.dc .pre button[aria-pressed=true] small{opacity:1;color:var(--mute)}
+.dc .opt .pr{color:var(--ink)}
+.dc .qty button,.dc .qty input{background:#11171c;border:1px solid var(--edge);border-radius:3px;color:var(--ink)}
+.dc .opt input:focus-visible+span,.dc .pre button:focus-visible,.dc .qty button:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+
+/* 报价：机柜监控屏 + 一张出单 */
+.dc .fig{border-radius:4px;border:1px solid var(--edge);background:linear-gradient(180deg,#151c22,#0a0e12)}
+.dc .res{background:#0d1216;border:1px solid var(--edge);border-radius:4px}
+.dc .lines td{border-bottom-color:#212a33}
+.dc .lines td:last-child,.dc .plans .num,.dc .figtxt b,.dc .bar b{font-family:"Barlow Semi Condensed","Noto Sans SC",sans-serif;font-weight:600}
+.dc .agree input{accent-color:var(--y)}
+.dc .go{border-radius:4px;border:1px solid #000;box-shadow:0 0 0 1px rgba(255,230,0,.25),0 8px 22px rgba(255,230,0,.10)}
+.dc .go:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(255,230,0,.5),0 10px 26px rgba(255,230,0,.18)}
+.dc .go2{background:#11171c;border:1px solid var(--edge);border-radius:4px;color:var(--ink)}
+
+/* 流程：一根蓝色网线，黄色数据包沿线跑；接口是网口 */
+.dc .steps ol::before{background:#24506f}
+.dc .steps li::before{border-radius:3px;background:#0a0d10;border:2px solid #3a4756}
+.dc .steps li:first-child::before{background:var(--y);border-color:#6b6100}
+
+/* 连接方式、方案、规则 */
+.dc .cols3>div{border-top:1px solid var(--edge)}
+.dc .ico .term{fill:#06080a}
+.dc .plans th{border-bottom:1px solid var(--rule)}
+.dc .incl li::before{width:7px;height:7px;border-radius:50%;background:var(--led);box-shadow:0 0 6px rgba(61,220,132,.55)}
+.dc .rules>.wrap{border-top:0}
+.dc .rules>.wrap::after{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:7px;border-radius:4px 4px 0 0;pointer-events:none;
+  background:repeating-linear-gradient(135deg,var(--y) 0 10px,#0a0c0f 10px 20px)}
+
+/* 最后一台：机柜门（冲孔钢板），按钮是黄色电源键 */
+.dc .cta .wrap{border-top:1px solid var(--edge);padding-top:clamp(22px,3.2vw,44px);
+  background:radial-gradient(circle,transparent 0 1.6px,#141a20 2.1px) 0 0/8px 8px,
+    radial-gradient(circle,rgba(61,220,132,.95) 0 2px,rgba(61,220,132,0) 10px) 30px 40px/230px 120px,
+    radial-gradient(circle,rgba(61,220,132,.85) 0 2px,rgba(61,220,132,0) 9px) 150px 90px/170px 140px,
+    radial-gradient(circle,rgba(255,176,32,.8) 0 2px,rgba(255,176,32,0) 9px) 90px 20px/310px 160px,
+    linear-gradient(180deg,#090c10,#05070a);
+  animation:dcdoor 7.2s steps(18,end) infinite}
+.dc .cta a{background:var(--y);color:#111;border:1px solid #000;border-radius:4px;box-shadow:0 0 0 1px rgba(255,230,0,.3),0 8px 22px rgba(255,230,0,.12)}
+
+/* 手机：底部下单条、弹窗 */
+.dc .bar{background:rgba(10,12,15,.97);border-top:1px solid var(--edge)}
+.dc .sheet>div{background:#11161b;border:1px solid var(--edge);border-radius:4px}
+.dc .sheet textarea{background:#0b0f13;border-color:var(--edge)}
+.dc .toast{background:#e6eef4;color:#0a0c0f}
+@media(max-width:600px){
+  .dc .band{padding-left:10px;padding-right:10px}
+  .dc .band>.wrap{padding:20px 14px}
+}
+
+/* 常见问题页的页脚：机房的地板，不是设备 —— 不装面板、不上螺丝、不装灯 */
+.dc .foot>.wrap{background:none;border:0;box-shadow:none;padding:0}
+.dc .foot>.wrap::before{content:none}
+
+/* —— 动态（v15）：机器一直在跑。灯在闪、光在走；系统设了「减少动态效果」就全部停住（沿用首页那条规则） —— */
+@keyframes dcfiber{from{background-position:0 0,0 0,0 0,0 0}to{background-position:900px 0,1300px 0,0 0,0 0}}
+@keyframes dcdoor{from{background-position:0 0,30px 40px,150px 90px,90px 20px,0 0}to{background-position:0 0,260px 40px,-20px 90px,400px 20px,0 0}}
+/* 每台设备右上角一排指示灯：滚到它，它就开机（灯一颗一颗亮），然后一直闪 */
+.dc .dc-leds{position:absolute;top:9px;right:28px;display:flex;align-items:center;gap:6px;pointer-events:none}
+.dc .dc-leds b{flex:none;width:5px;height:5px;border-radius:50%;background:#14261b;
+  transition:background-color 0s calc(var(--k) * 90ms),box-shadow 0s calc(var(--k) * 90ms)}
+.dc .dc-leds b.pw{margin-right:6px}
+.dc .dc-leds b.amb{margin-left:6px}
+.dc .dc-leds.on b{background:var(--led);box-shadow:0 0 6px rgba(61,220,132,.7);animation:dcact var(--d) steps(1,end) var(--o) infinite}
+.dc .dc-leds.on b.pw{animation:none}
+.dc .dc-leds.on b.amb{background:var(--amb);box-shadow:0 0 6px rgba(255,176,32,.6);animation:dcamb var(--d) steps(1,end) var(--o) infinite}
+@keyframes dcact{0%{opacity:1}17%{opacity:.12}23%{opacity:1}49%{opacity:.2}55%{opacity:1}79%{opacity:.15}84%{opacity:1}}
+@keyframes dcamb{0%{opacity:.16}70%{opacity:1}78%{opacity:.16}}
+@media(max-width:767px){.dc .promo-in>.dc-leds{display:none}}
+/* 你选中的那一格：黄灯慢慢呼吸 */
+.dc .opt input:checked+span::after,.dc .pre button[aria-pressed=true]::after{animation:dcbreathe 2.6s ease-in-out infinite}
+@keyframes dcbreathe{50%{box-shadow:0 0 0 1px #6b6100,0 0 18px 3px rgba(255,230,0,.95)}}
+</style>
+<script id="dc-motion">
+addEventListener('DOMContentLoaded', () => {
+  // 每台设备（每段面板 + 电脑上的显示器单元）右上角装一排指示灯：电源常亮 + 5 颗活动灯 + 1 颗琥珀灯。纯装饰，读屏跳过。
+  let seed = 11;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }   // 滚到它才开机，开了就不再关
+  }), {rootMargin: '0px 0px -8% 0px'}) : null;
+  document.querySelectorAll('.band:not(.foot)>.wrap, .promo-in').forEach(u => {
+    const s = document.createElement('i');
+    s.className = 'dc-leds';
+    s.setAttribute('aria-hidden', 'true');
+    for (let k = 0; k < 7; k++) {
+      const b = document.createElement('b');
+      if (k === 0) b.className = 'pw'; else if (k === 6) b.className = 'amb';
+      b.style.cssText = `--k:${k};--d:${(0.8 + rnd() * 2.4).toFixed(2)}s;--o:${(-rnd() * 3).toFixed(2)}s`;
+      s.appendChild(b);
+    }
+    u.appendChild(s);
+    if (io) io.observe(s); else s.classList.add('on');
+  });
+});
+</script>
+<style>
+.navin>.account-login{display:inline-flex;flex:none;align-items:center;justify-content:center;min-height:40px;padding:0 13px;border:1px solid #ffe600;border-radius:4px;color:#ffe600;font-size:15px;font-weight:650;text-decoration:none;white-space:nowrap}
+.navin>.account-login:hover{background:#ffe600;color:#101315}
+.navin>.account-login:focus-visible{outline:3px solid #ffe600;outline-offset:3px}.navin>.lang{display:inline-flex;flex:none;align-items:center;justify-content:center;min-height:40px;padding:0 11px;margin-left:8px;border:1px solid #34404d;border-radius:4px;color:inherit;font-size:15px;font-weight:650;text-decoration:none;white-space:nowrap}.navin>.lang:hover{border-color:#ffe600;color:#ffe600}.navin>.lang:focus-visible{outline:3px solid #ffe600;outline-offset:3px}@media(max-width:600px){.navin>.lang{margin-left:0;padding:0 9px;min-height:36px}}@media(max-width:420px){.navin{column-gap:10px}}@media(max-width:480px){html[lang=en] .brand .tag{display:none}}
+/* 12-05：四种配套、Mac mini 和代付账号示意图、机主一段 */
+@container (max-width:400px){.o2{grid-template-columns:minmax(0,1fr)}}
+.opt .sp{white-space:nowrap;font-variant-numeric:tabular-nums}
+.floor{fill:#2a2e33}
+.chip{fill:#111}
+.cl{fill:#111;opacity:.5}
+.host ul,.host ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.host li{display:flex;gap:8px;align-items:baseline}
+.host .note{margin-top:16px}
+.host ul li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--led);box-shadow:0 0 6px rgba(61,220,132,.55);transform:translateY(-2px)}
+.host ol{counter-reset:s}
+.host ol li::before{counter-increment:s;content:counter(s);flex:none;width:16px;font-weight:700;color:var(--mute);font-variant-numeric:tabular-nums}
+.host .lead{margin-bottom:24px}
+.host-go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}
+.host-go .go{display:inline-flex;align-items:center;justify-content:center;width:auto;padding:0 28px;margin:0}
+@media(min-width:768px) and (max-width:959px){.pill{display:none}.links{gap:16px}}   /* 平板：页头一行放不下，先收起「曼谷节点预约中」 */
+@media(max-width:420px){.links{gap:10px}.links a{font-size:14px}}
+@media(max-width:359px){.links{gap:8px}.links a{font-size:13px}}
+@media(max-width:600px){.navin>.account-login{margin-left:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="navin">
+  <a class="brand" href="#pick" aria-label="Budayang AI Workstation"><svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><rect x="1" y="4" width="28" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23.5" cy="10" r="2.2" fill="#ffe600" stroke="currentColor" stroke-width="1"/></svg>Budayang<span class="tag">AI Workstation</span></a>
+  <nav class="links" aria-label="Page navigation"><a href="#pick">Configure</a><a href="#connect">Connect</a><a href="#plans">Plans</a><a href="#rules">Accounts &amp; regions</a><a href="#host">Hosts</a><a href="faq.html">FAQ</a></nav>
+  <span class="pill"><i class="dot" aria-hidden="true"></i>Bangkok node now booking</span>
+  <a class="account-login" href="https://pay.budayangai.com/login?lang=en" referrerpolicy="no-referrer">Log in</a><a class="lang" href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
+</div></header>
+<main>
+<section id="film" class="promo" aria-label="30-second film"><div class="promo-in">
+  <div class="pv">
+    <video id="pv" src="/promo-en.mp4?v=1" poster="/promo-en.jpg?v=1" muted autoplay loop playsinline preload="auto" aria-label="Budayang AI Workstation 30-second film"></video>
+    <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('pv');v.removeAttribute('autoplay');v.pause();v.controls=true}</script>
+    <button type="button" class="snd" id="snd" aria-pressed="false">Sound on</button>
+  </div>
+  <div class="pt">
+    <h2>Budayang in 30 seconds</h2>
+    <p class="lead">A Virtual PC in a Bangkok data center, or a Mac mini at a partner host&#39;s home. One machine per person, and your AI agents keep running around the clock. If your connection drops, the jobs on the machine keep going.</p>
+    <div class="pt-go"><a class="go" href="#pick">Configure yours</a><a class="pt-faq" href="faq.html">FAQ</a></div>
+  </div>
+</div></section>
+<section id="pick" class="band"><div class="wrap">
+  <h1>An AI workstation that&#39;s yours alone</h1>
+  <p class="lead">A Virtual PC in a Bangkok data center, or a Mac mini at a partner host&#39;s home. One machine per person, and your AI agents keep running around the clock. Billed monthly and paid in USDT; send your quote to an advisor to order.</p>
+  <div class="tool">
+    <form class="ctl" id="f">
+      <fieldset><legend>Plan</legend><div class="opts o2">
+        <label class="opt"><input type="radio" name="device" value="vm" id="dev-vm" checked><span><b>Virtual PC</b><small>Bangkok data center</small><small class="sp">15 vCPU · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">570 USDT / month</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu"><span><b>Mac mini + Claude billing</b><small>At a partner host&#39;s home</small><small class="sp">12-core · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">499 USDT / month</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>At a partner host&#39;s home</small><small class="sp">12-core · 16 GB · 256 GB</small><small>No Claude billing</small><small class="pr">169 USDT / month</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="ultra" id="dev-ultra"><span><b>Claude billing only</b><small>No computer</small><small>Use your own computer</small><small>Claude Ultra billing</small><small class="pr">399 USDT / month</small></span></label>
+      </div><p class="note" id="plan-note">Hosted in Bangkok. One machine per person, used only by you. Billed monthly in advance; no discounts for now.</p></fieldset>
+      <fieldset><legend>Quantity</legend>
+        <div class="qty"><button type="button" id="minus" aria-label="Decrease">−</button><input id="qty" type="number" inputmode="numeric" min="1" max="20" value="1" aria-label="Quantity"><button type="button" id="plus" aria-label="Increase">+</button><span id="unit">machine</span></div>
+        <p class="note" id="qty-note">Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.</p>
+      </fieldset>
+    </form>
+    <div class="side">
+      <div class="fig" id="fig">
+        <svg id="rack" role="img" aria-label="Diagram of the Bangkok rack, with your machine in yellow"></svg>
+        <div class="figtxt"><small>Total</small><b id="total">570<span class="cur"> USDT</span></b><p id="s1">570 USDT per month</p><p id="s2">Paid monthly in advance. Don&#39;t renew and it stops next month.</p><p class="live"><i class="dot" aria-hidden="true"></i><span>Bangkok time <span id="clock">--:--:--</span> · <span id="live-t">Machines run 24/7</span></span></p></div>
+      </div>
+      <div class="res" id="res">
+        <h3>Quote breakdown</h3>
+        <table class="lines"><tbody id="lines"></tbody></table>
+        <label class="agree" id="agreebox"><input type="checkbox" id="agree"><span>I confirm that the users live in a region where the AI service is supported, such as Thailand, Singapore or Malaysia; that each AI account is opened with the user&#39;s own email, held in their own name and never shared or lent; and that the company is not controlled by individuals or companies in unsupported regions such as mainland China, Hong Kong, Macau or Russia. <span id="agree-mac" hidden>The rented Mac mini will be used only for software development, in line with Apple&#39;s <a href="https://www.apple.com/legal/sla/" target="_blank" rel="noopener">macOS license agreement</a>.</span></span></label>
+        <p class="err" id="err" hidden>Tick the box above before sending your quote to an advisor.</p>
+        <a class="go" id="wa" hidden target="_blank" rel="noopener">Order via WhatsApp</a>
+        <a class="go" id="tg" hidden target="_blank" rel="noopener">Order via Telegram</a>
+        <button type="button" class="go" id="copy">Copy quote for an advisor</button>
+        <p class="fine">Priced and settled in USDT, excluding service tax where applicable; the contract is final. Nothing is charged until an advisor confirms.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band steps" aria-labelledby="h-steps"><div class="wrap">
+  <h2 id="h-steps">From quote to launch</h2>
+  <ol>
+    <li><b>Configure and send it to an advisor</b><p>No sign-up. The price is worked out on the spot; tick one box and send.</p></li>
+    <li><b>The advisor confirms; sign and pay the first month</b><p>We confirm the quantity and launch date. Once you sign the contract, the advisor sends you a payment link. Pay the first month in USDT and it&#39;s confirmed automatically when it arrives. After that, you pay monthly in advance.</p></li>
+    <li><b>Handover and acceptance</b><p>We set up the machine and hand it over for you to check. For Claude billing only, we let you know once it&#39;s active. If we miss the launch date in the contract, your first month is refunded in full.</p></li>
+  </ol>
+</div></section>
+
+<section id="connect" class="band conn"><div class="wrap">
+  <h2>Two ways to connect, both only to your own machine</h2>
+  <div class="cols3 two">
+    <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="scr" x="8" y="5" width="104" height="52" rx="6"/><rect class="stand" x="52" y="58" width="16" height="6"/><rect class="stand" x="40" y="64" width="40" height="3" rx="1.5"/><rect class="ln" x="17" y="14" width="44" height="5" rx="2"/><rect class="ln" x="17" y="24" width="62" height="5" rx="2"/><rect class="ln" x="17" y="34" width="32" height="5" rx="2"/><path class="cursor" d="M0 0V14L4 10.5L7 16.5L9.4 15.4L6.5 9.6H11.5Z"/></svg><h3>RustDesk app</h3><p>Works on Windows, Mac, Android and iPhone. Enter the machine ID and password to see the desktop, just like TeamViewer. Connections go through our own servers with end-to-end encryption, never public servers.</p></div>
+    <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="term" x="4" y="6" width="112" height="58" rx="6"/><circle class="tb" cx="14" cy="15" r="2.5"/><circle class="tb" cx="22" cy="15" r="2.5"/><circle class="tb" cx="30" cy="15" r="2.5"/><text class="tt" x="14" y="44">$ claude</text><rect class="caret" x="84" y="33" width="8" height="14"/></svg><h3>SSH terminal</h3><p>For coding and running command-line agents like Claude Code, a direct terminal connection uses the least data. If your connection drops, the jobs on the machine keep going. SSH is available on Virtual PCs only for now; Mac minis use RustDesk.</p></div>
+  </div>
+  <p class="note">If you prefer TeamViewer, you can install it yourself; you&#39;ll need your own commercial license.</p>
+</div></section>
+
+<section id="plans" class="band"><div class="wrap">
+  <h2>Four plans, all monthly and paid in USDT</h2>
+  <div class="scroll"><table class="plans stack">
+    <thead><tr><th>Plan</th><th>Specs</th><th>Best for</th><th class="num">Monthly fee</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Plan"><b>Virtual PC</b></td><td data-l="Specs">Bangkok data center, 15 vCPU, 16 GB RAM, 256 GB disk, Claude Ultra billing included</td><td data-l="Best for">One person or one role, with agents running all day</td><td data-l="Monthly fee" class="num">570 USDT / machine</td></tr>
+      <tr><td data-l="Plan"><b>Mac mini + Claude billing</b></td><td data-l="Specs">At a partner host&#39;s home, 12-core, 16 GB RAM, 256 GB disk, Claude Ultra billing included</td><td data-l="Best for">Coding and building Apple apps, when you need a Mac and Claude</td><td data-l="Monthly fee" class="num">499 USDT / machine</td></tr>
+      <tr><td data-l="Plan"><b>Mac mini</b></td><td data-l="Specs">At a partner host&#39;s home, 12-core, 16 GB RAM, 256 GB disk, no Claude billing</td><td data-l="Best for">Coding and building Apple apps, paying for Claude yourself</td><td data-l="Monthly fee" class="num">169 USDT / machine</td></tr>
+      <tr><td data-l="Plan"><b>Claude billing only</b></td><td data-l="Specs">Claude Ultra billing, no computer</td><td data-l="Best for">You have a computer and just need Claude Ultra</td><td data-l="Monthly fee" class="num">399 USDT / account</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The Virtual PC, Mac mini + Claude billing and Claude billing only plans include billing for one Claude Ultra account (held in the user&#39;s own name), taxes and the billing service fee. The Mac mini plan on its own does not include Claude billing.</p>
+  <ul class="incl"><li>Virtual PCs are hosted in a Bangkok data center</li><li>Encrypted remote access with RustDesk (plus SSH on Virtual PCs)</li><li>Automatic alerts if a machine goes offline</li><li>Human support every day, 10:00–22:00 Bangkok time</li><li>Free repair or replacement if something breaks</li><li>Your data is kept for 7 days after your rental ends</li></ul>
+</div></section>
+
+<section id="rules" class="band rules"><div class="wrap">
+  <h2>AI accounts in your name, service regions in the contract</h2>
+  <div class="cols">
+    <div><h3>Accounts in your name</h3><p>Claude, ChatGPT and other accounts are always registered with your own email and belong to you. On plans with Claude billing, the official Claude Ultra fee is included in your monthly fee and we pay it for you: you settle with us in USDT, we pay the provider, and we never touch your password. We don&#39;t open accounts for you, and accounts are never shared or lent, as each provider&#39;s terms require. Switching machines or ending your rental doesn&#39;t affect your accounts or data.</p></div>
+    <div><h3>Supported regions only</h3><p>Users must live in a region the AI service supports, such as Thailand, Singapore, Malaysia, Indonesia, the Philippines or Vietnam. We don&#39;t serve individuals in unsupported regions such as mainland China, Hong Kong, Macau or Russia, or companies controlled by individuals or companies there. We check this when you sign. If an AI account is banned by the provider because this rule was broken, hosting and billing fees already paid are not refunded. The same applies to Mac minis: the host and the machine must both be in a supported region.</p></div>
+  </div>
+</div></section>
+
+<section id="host" class="band host"><div class="wrap">
+  <h2>Have a Mac mini? Connect it to Budayang and earn every month</h2>
+  <p class="lead">Connect your Mac mini and we rent it to developers. For each month a machine is rented out, you earn 80 USDT, which you can claim once that month ends.</p>
+  <div class="cols">
+    <div><h3>Requirements</h3><ul><li>A Mac mini with 12 cores, 16 GB and 256 GB or better, running macOS 26 or later</li><li>Always on and online, ideally on a wired connection</li><li>You and the machine are in a supported region (not mainland China, Hong Kong, Macau or Russia)</li><li>Up to 2 machines per household; machines on the same router count as one household</li></ul></div>
+    <div><h3>How to connect</h3><ol><li>Register on the host page</li><li>Paste the one-line command we give you into Terminal on the Mac and press Return</li><li>We review it, and once approved it goes live</li><li>You earn from the moment it&#39;s rented; check anytime in our Telegram bot</li></ol></div>
+  </div>
+  <p class="note">Refer another host and you get 10% of their monthly earnings per machine. One level only.</p>
+  <div class="host-go"><a class="go" href="https://pay.budayangai.com/host?lang=en" referrerpolicy="no-referrer">Register a Mac mini</a><a class="pt-faq" href="https://pay.budayangai.com/host/terms?lang=en" referrerpolicy="no-referrer">Host terms</a></div>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <div><h2>Get a quote, then talk to an advisor</h2><p class="lead">Send your quote to an advisor. Nothing is charged until the specs and launch date are confirmed.</p></div>
+  <a href="#pick">Back to configure</a>
+</div></section>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p>Claude, ChatGPT, Mac mini, macOS, RustDesk, TeamViewer and other names belong to their respective companies. This service is not affiliated with them.</p>
+</div></footer>
+
+<div class="bar" id="bar"><div><b id="bar-total">570 USDT</b><small id="bar-sub">570 USDT per month</small></div><button type="button" id="bar-go">Order</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sheet" id="sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="sheet-h"><h3 id="sheet-h">Press and hold to select all, then copy and send it to an advisor</h3><textarea id="sheet-t" readonly></textarea><button type="button" class="go" id="sheet-x">Close</button></div></div>
+
+<script id="film-js">
+(() => {
+  const v = document.getElementById('pv'), b = document.getElementById('snd'), sec = document.getElementById('film');
+  if (!v || !b || !sec) return;
+  const setSnd = on => { v.muted = !on; b.textContent = on ? 'Mute' : 'Sound on'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); };
+  const toggle = () => { if (v.muted) { setSnd(true); v.currentTime = 0; v.play().catch(() => {}); } else setSnd(false); };
+  b.addEventListener('click', toggle); v.addEventListener('click', toggle);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      document.body.classList.toggle('promo-on', e.isIntersecting && e.intersectionRatio > 0.35);
+      if (e.isIntersecting) { if (v.autoplay || !v.muted) v.play().catch(() => {}); } else v.pause();
+    }, {threshold: [0, 0.35, 0.6]}).observe(sec);
+  }
+})();
+</script>
+<script id="pricing">
+const P = (() => {
+  const PRICE = {vm: 570, macu: 499, mac: 169, ultra: 399};       // 跟后台的四个配套一致（USDT / 月）
+  const NAME = {vm: 'Virtual PC (15 vCPU / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
+    macu: 'Mac mini + Claude billing (12-core / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
+    mac: 'Mac mini (12-core / 16 GB RAM / 256 GB disk, no Claude billing)',
+    ultra: 'Claude billing only (Claude Ultra billing, no computer)'};
+  const UNIT = {vm: ['machine', 'machines'], macu: ['machine', 'machines'], mac: ['machine', 'machines'], ultra: ['account', 'accounts']};
+  const num = n => n.toLocaleString('en-US'), usdt = n => num(n) + ' USDT';
+  function quote(c) {
+    const k = PRICE[c.k] ? c.k : 'vm', total = PRICE[k] * c.qty;
+    return {k, u: UNIT[k][c.qty === 1 ? 0 : 1], m: 1, unit: PRICE[k], total, perMonth: total, machines: c.qty, mac: k === 'mac' || k === 'macu'};
+  }
+  function planText(c, q) {
+    const where = q.k === 'vm' ? 'Data center: Bangkok' : q.mac ? 'Machine: Mac mini at a partner host\'s home' : null;
+    const ultra = q.k === 'mac' ? 'Claude Ultra: billing not included'
+      : q.k === 'ultra' ? `Claude Ultra: billing for ${c.qty} ${q.u} (each in the user's own name)`
+      : 'Claude Ultra: billing for one account per machine (in the user\'s own name)';
+    return ['[Budayang AI Workstation quote]', `Plan: ${NAME[q.k]} × ${c.qty} ${q.u}`, where, 'Billing: monthly, paid in advance',
+      `Monthly fee: ${usdt(q.unit)} × ${c.qty} ${q.u} = ${usdt(q.total)}`, ultra, 'Settlement currency: USDT',
+      'Confirmed: users live in a supported region; AI accounts are opened with their own email and held in their own name; the company is not controlled from an unsupported region',
+      q.mac ? 'Confirmed: the Mac mini is used only for software development, under Apple\'s macOS license agreement' : null].filter(Boolean).join('\n');
+  }
+  return {PRICE, NAME, UNIT, quote, planText, usdt, num};
+})();
+</script>
+<script>
+{
+  const CONFIG = {whatsapp: '60133501168', telegram: 'NessEntertainment'};  // 顾问联系方式：WhatsApp 带国家码不带加号，Telegram 填用户名不带 @；都空着就只显示复制按钮
+  const $ = id => document.getElementById(id), f = $('f'), qtyEl = $('qty'), svg = $('rack');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const r1 = v => Math.round(v * 10) / 10, RW = 11.4, GAP = 2.4, RH = 10.6;
+  let cur = null, prev = 0, seed = 7;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const blinkStyle = () => `--d:${(1.8 + rnd() * 2.6).toFixed(2)}s;--o:${(-rnd() * 4).toFixed(2)}s`;
+  const val = n => (f.querySelector(`input[name=${n}]:checked`) || {}).value;
+  const clampQty = () => Math.min(20, Math.max(1, parseInt(qtyEl.value, 10) || 1));
+  const read = () => ({k: val('device') || 'vm', qty: clampQty()});
+  const NOTE = {vm: 'Hosted in Bangkok. One machine per person, used only by you. Billed monthly in advance; no discounts for now.',
+    macu: 'At a partner host\'s home. One machine per person, used only by you. Under Apple\'s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.',
+    mac: 'At a partner host\'s home. One machine per person, used only by you. Under Apple\'s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.',
+    ultra: 'No computer included. Your Claude account is opened with your own email and held in your name; we pay the official fee for you every month and never touch your password.'};
+  const QNOTE = {vm: 'Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.',
+    macu: 'Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.',
+    mac: 'Claude billing not included; for that, choose “Mac mini + Claude billing”. For more than 20, ask about an enterprise plan.',
+    ultra: 'One billing per account. For more than 20 accounts, ask about an enterprise plan.'};
+  const LINE = {vm: 'Claude Ultra billing for one account per machine', macu: 'Mac mini, Claude Ultra billing for one account per machine',
+    mac: 'Mac mini, no Claude billing', ultra: 'Claude Ultra billing, no computer'};
+  const ARIA = {vm: 'Diagram of the Bangkok rack, with your machine in yellow', macu: 'Diagram of your Mac mini, in yellow',
+    mac: 'Diagram of your Mac mini, in yellow', ultra: 'Diagram of your billed accounts, in yellow'};
+
+  function mini(x, y, w, h, n, q) {
+    const a = `x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" rx="${r1(.16 * h)}"`;
+    if (n >= q.machines) return `<rect class="mini empty" ${a}/>`;
+    return `<g class="${n >= prev ? 'new' : 'old'}"><rect class="mine" ${a}/><circle class="led" style="${blinkStyle()}" cx="${r1(x + w * .88)}" cy="${r1(y + h / 2)}" r="${r1(Math.max(1.6, h * .07))}"/></g>`;
+  }
+
+  function rack(W, H, q, wide) {                      // 虚拟电脑：曼谷机柜，空位画虚线
+    const racks = q.machines > 12 ? 2 : 1;
+    const tx = svg.nextElementSibling;   // 合计文字块：窄屏时按它的实际高度给机柜让位
+    const top = wide ? 16 : tx.offsetTop + tx.offsetHeight + 14, left = wide ? W * .55 : 16, bottom = 56;
+    const U = Math.min((H - top - bottom) / RH, (W - left - 16) / (racks * RW + (racks - 1) * GAP));
+    const tw = (racks * RW + (racks - 1) * GAP) * U;
+    const x0 = left + (W - left - 16 - tw) / 2, y0 = top + (H - top - bottom - RH * U) / 2;
+    let o = '<defs><linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>';
+    let n = 0;
+    for (let r = 0; r < racks; r++) {
+      const rx = x0 + r * (RW + GAP) * U, ix = rx + .95 * U, iw = (RW - 1.9) * U, pw = (iw - .9 * U) / 12;
+      o += `<rect class="frame" x="${r1(rx)}" y="${r1(y0)}" width="${r1(RW * U)}" height="${r1(RH * U)}" rx="${r1(.25 * U)}"/>`;
+      for (const ox of [.3, RW - .8]) o += `<rect class="rail" x="${r1(rx + ox * U)}" y="${r1(y0 + .3 * U)}" width="${r1(.5 * U)}" height="${r1(10 * U)}"/>`;
+      o += `<rect class="unit" x="${r1(ix)}" y="${r1(y0 + .35 * U)}" width="${r1(iw)}" height="${r1(.85 * U)}" rx="${r1(.12 * U)}"/>`;
+      for (let p = 0; p < 12; p++) {
+        const px = ix + .45 * U + p * pw;
+        o += `<rect class="port" x="${r1(px)}" y="${r1(y0 + .66 * U)}" width="${r1(pw * .55)}" height="${r1(.3 * U)}"/>`;
+        o += `<rect class="act${p % 4 === 3 ? ' amb' : ''}" style="${blinkStyle()}" x="${r1(px)}" y="${r1(y0 + .47 * U)}" width="${r1(pw * .55)}" height="${r1(Math.max(1.2, .1 * U))}"/>`;
+      }
+      const mh = 1.12 * U, mw = mh * 2.54, g = (iw - 3 * mw) / 4;
+      for (let s = 0; s < 4; s++) {
+        const pl = y0 + 1.3 * U + (s + 1) * 2 * U - .1 * U;
+        o += `<rect class="shelf" x="${r1(ix)}" y="${r1(pl)}" width="${r1(iw)}" height="${r1(.1 * U)}"/>`;
+        for (let k = 0; k < 3; k++, n++) o += mini(ix + g + k * (mw + g), pl - mh, mw, mh, n, q);
+      }
+      const py = y0 + 9.4 * U;
+      o += `<rect class="unit" x="${r1(ix)}" y="${r1(py)}" width="${r1(iw)}" height="${r1(.8 * U)}" rx="${r1(.12 * U)}"/>`;
+      for (let p = 0; p < 8; p++) o += `<circle class="port" cx="${r1(ix + iw * (p + .5) / 8)}" cy="${r1(py + .4 * U)}" r="${r1(.17 * U)}"/>`;
+      o += `<rect class="sweep" style="--h:${r1(8.4 * U)}px" x="${r1(ix)}" y="${r1(y0 + .3 * U)}" width="${r1(iw)}" height="${r1(1.4 * U)}" fill="url(#sw)"/>`;
+    }
+    const key = `Your ${q.machines} ${q.u}`, sub = 'Bangkok data center';
+    const kx = r1(wide ? 20 : x0), ky = r1(H - 34);
+    o += `<rect class="mine" x="${kx}" y="${r1(ky - 13)}" width="14" height="14" rx="3"/><text class="key" x="${r1(kx + 22)}" y="${ky}">${key}</text><text class="cap" x="${kx}" y="${r1(ky + 22)}">${sub}</text>`;
+    return o;
+  }
+
+  function grid(W, H, q, wide) {                      // Mac mini（正面）或代付账号：一格一个，只画你的
+    const tx = svg.nextElementSibling, n = q.machines, mac = q.mac;
+    const top = wide ? 24 : tx.offsetTop + tx.offsetHeight + 18, left = wide ? W * .55 : 16, bottom = 64;
+    const AR = mac ? 2.54 : 1.6, fit = c => Math.min((H - top - bottom) / Math.ceil(n / c) * (mac ? .46 : .7), (W - left - 16) / c * .8 / AR);
+    let cols = 1;
+    for (let c = 2; c <= Math.min(n, 4); c++) if (fit(c) > fit(cols)) cols = c;   // 列数挑画出来最大的那种
+    const rows = Math.ceil(n / cols), cw = (W - left - 16) / cols, ch = (H - top - bottom) / rows, h = fit(cols), w = h * AR;
+    let o = '';
+    for (let i = 0; i < n; i++) {
+      const cx = left + cw * (i % cols + .5), cy = top + ch * (Math.floor(i / cols) + .5), x = cx - w / 2, y = cy - h / 2;
+      const a = `x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}"`;
+      const g = mac
+        ? `<rect class="floor" x="${r1(x - w * .1)}" y="${r1(y + h + 1)}" width="${r1(w * 1.2)}" height="${r1(Math.max(1.5, h * .05))}"/>`
+          + `<rect class="mine" ${a} rx="${r1(h * .2)}"/>`
+          + `<circle class="led" style="${blinkStyle()}" cx="${r1(x + w * .9)}" cy="${r1(y + h * .5)}" r="${r1(Math.max(1.6, h * .045))}"/>`
+        : `<rect class="mine" ${a} rx="${r1(h * .1)}"/>`
+          + `<circle class="chip" cx="${r1(x + w * .23)}" cy="${r1(y + h * .4)}" r="${r1(h * .13)}"/>`
+          + `<path class="chip" d="M${r1(x + w * .1)} ${r1(y + h * .78)}a${r1(w * .13)} ${r1(h * .2)} 0 0 1 ${r1(w * .26)} 0Z"/>`
+          + `<rect class="cl" x="${r1(x + w * .45)}" y="${r1(y + h * .34)}" width="${r1(w * .42)}" height="${r1(h * .09)}" rx="${r1(h * .04)}"/>`
+          + `<rect class="cl" x="${r1(x + w * .45)}" y="${r1(y + h * .54)}" width="${r1(w * .28)}" height="${r1(h * .09)}" rx="${r1(h * .04)}"/>`;
+      o += `<g class="${i >= prev ? 'new' : 'old'}">${g}</g>`;
+    }
+    const kx = r1(wide ? 20 : left), ky = r1(H - 34);
+    return o + `<rect class="mine" x="${kx}" y="${r1(ky - 13)}" width="14" height="14" rx="3"/><text class="key" x="${r1(kx + 22)}" y="${ky}">Your ${n} ${q.u}</text>`
+      + `<text class="cap" x="${kx}" y="${r1(ky + 22)}">${mac ? 'At a partner host\'s home' : 'Claude Ultra paid for you monthly'}</text>`;
+  }
+
+  function draw() {
+    if (!cur) return;
+    const W = svg.clientWidth, H = svg.clientHeight;
+    if (!W || !H) return;
+    seed = 7;
+    const {q} = cur, wide = W >= 520;
+    svg.innerHTML = q.k === 'vm' ? rack(W, H, q, wide) : grid(W, H, q, wide);
+    prev = q.machines;
+  }
+
+  function tween(el, to, show) {                       // 金额滚动到新值；减少动画时直接换
+    const from = +el.dataset.v || 0;
+    el.dataset.v = to;
+    cancelAnimationFrame(el.raf);
+    if (calm.matches || !from || from === to) { el.innerHTML = show(to); el.dataset.done = '1'; return; }
+    el.dataset.done = '0';
+    const t0 = performance.now();
+    const step = t => {
+      const k = Math.min(1, (t - t0) / 420), e = 1 - (1 - k) ** 3;
+      el.innerHTML = show(Math.round(from + (to - from) * e));
+      if (k < 1) el.raf = requestAnimationFrame(step); else el.dataset.done = '1';
+    };
+    el.raf = requestAnimationFrame(step);
+  }
+
+  function update() {
+    const c = read(), q = P.quote(c);
+    qtyEl.value = c.qty;
+    if (cur && cur.q.k !== q.k) prev = 0;                      // 换配套：示意图整个重画，一起滑进来
+    if (cur && q.mac && !cur.q.mac) $('agree').checked = false;  // 换到 Mac mini：多了一句要确认，重新勾
+    cur = {c, q};
+    $('unit').textContent = q.u;
+    $('plan-note').textContent = NOTE[q.k];
+    $('qty-note').textContent = QNOTE[q.k];
+    $('agree-mac').hidden = !q.mac;
+    $('live-t').textContent = q.k === 'ultra' ? 'Paid on time every month' : 'Machines run 24/7';
+    svg.setAttribute('aria-label', ARIA[q.k]);
+    const rows = [[`Monthly fee ${P.usdt(q.unit)} × ${c.qty} ${q.u} (${LINE[q.k]})`, P.usdt(q.total)]];
+    $('lines').innerHTML = rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+    tween($('total'), q.total, v => P.num(v) + '<span class="cur"> USDT</span>');
+    tween($('bar-total'), q.total, v => P.usdt(v));
+    $('s1').textContent = `${P.usdt(q.perMonth)} per month`;
+    $('s2').textContent = 'Paid monthly in advance. Don\'t renew and it stops next month.';
+    $('bar-sub').textContent = `${P.usdt(q.perMonth)} per month`;
+    if (CONFIG.whatsapp) $('wa').href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(P.planText(c, q))}`;
+    if (CONFIG.telegram) $('tg').href = `https://t.me/${CONFIG.telegram}?text=${encodeURIComponent(P.planText(c, q))}`;
+    draw();
+  }
+
+
+  const ok = () => $('agree').checked;
+  function toast(t) { const el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('on'), 2200); }
+  function blocked() {
+    $('err').hidden = false;
+    const a = $('agreebox');
+    a.classList.remove('shake'); void a.offsetWidth; a.classList.add('shake');
+    a.scrollIntoView({block: 'center', behavior: calm.matches ? 'auto' : 'smooth'});
+  }
+  async function copy() {
+    if (!ok()) return blocked();
+    $('err').hidden = true;
+    const t = P.planText(cur.c, cur.q);
+    try { await navigator.clipboard.writeText(t); toast('Copied. Paste it into a chat with an advisor.'); }
+    catch (e) { $('sheet-t').value = t; $('sheet').hidden = false; $('sheet-t').focus(); $('sheet-t').select(); }
+  }
+  function go() {
+    if (!ok()) return blocked();
+    $('err').hidden = true;
+    const a = CONFIG.whatsapp ? $('wa') : CONFIG.telegram ? $('tg') : null;
+    if (a) window.open(a.href, '_blank', 'noopener'); else copy();
+  }
+
+  if (CONFIG.whatsapp) $('wa').hidden = false;
+  if (CONFIG.telegram) { $('tg').hidden = false; if (CONFIG.whatsapp) $('tg').className = 'go2'; }
+  if (CONFIG.whatsapp || CONFIG.telegram) { $('copy').className = 'go2'; $('copy').textContent = 'Copy quote only'; $('bar-go').textContent = CONFIG.whatsapp ? 'Order on WhatsApp' : 'Order on Telegram'; }
+  f.addEventListener('change', update);
+  f.addEventListener('submit', e => e.preventDefault());
+  qtyEl.addEventListener('input', () => { if (qtyEl.value !== '') update(); });
+  $('minus').addEventListener('click', () => { qtyEl.value = clampQty() - 1; update(); });
+  $('plus').addEventListener('click', () => { qtyEl.value = clampQty() + 1; update(); });
+  $('copy').addEventListener('click', copy);
+  $('bar-go').addEventListener('click', go);
+  for (const id of ['wa', 'tg']) $(id).addEventListener('click', e => { if (!ok()) { e.preventDefault(); blocked(); } });
+  $('agree').addEventListener('change', () => { if (ok()) { $('err').hidden = true; $('agreebox').classList.remove('shake'); } });
+  $('sheet-x').addEventListener('click', () => { $('sheet').hidden = true; });
+  const rackObserver = new ResizeObserver(draw);
+  rackObserver.observe(svg);
+  const clockFmt = new Intl.DateTimeFormat('en-GB', {timeZone: 'Asia/Bangkok', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'});
+  const tick = () => { $('clock').textContent = clockFmt.format(new Date()); };
+  tick();
+  setInterval(tick, 1000);
+  update();
+}
+</script>
+</body>
+</html>
