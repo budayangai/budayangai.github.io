@@ -4,12 +4,12 @@
 <meta charset="utf-8"><script>(function(){var K='bdy_lang',en=location.pathname.indexOf('/en/')===0,s=null;try{s=localStorage.getItem(K)}catch(e){}var b=/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent);var l=((navigator.languages&&navigator.languages[0])||navigator.language||'zh').toLowerCase();var want=s||(b?null:(l.indexOf('zh')===0?'zh':'en'));if(!en&&want==='en')location.replace('/en'+(location.pathname==='/index.html'?'/':location.pathname)+location.search+location.hash);else if(en&&s==='zh')location.replace((location.pathname.replace(/^\/en(\/index\.html)?/,'')||'/')+location.search+location.hash);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lang');if(a)try{localStorage.setItem(K,a.getAttribute('hreflang')==='en'?'en':'zh')}catch(x){}})})();</script><link rel="alternate" hreflang="zh-CN" href="https://budayangai.com/"><link rel="alternate" hreflang="en" href="https://budayangai.com/en/"><link rel="alternate" hreflang="x-default" href="https://budayangai.com/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Budayang AI Workstation</title>
-<meta name="description" content="A dedicated AI workstation that keeps your AI agents running 24/7: a Virtual PC in a Bangkok data center for 570 USDT a month (Claude Ultra billing included), a Mac mini at a partner host&#39;s home from 169 USDT a month, or Claude Ultra billing only for 399 USDT a month. Paid in USDT.">
+<meta name="description" content="A dedicated Mac mini that keeps your AI agents running 24/7: a Mac mini at a partner host&#39;s home for 169 USDT a month, or 499 USDT with Claude Ultra billing included. Claude Ultra billing only is 399 USDT a month. Paid in USDT.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://budayangai.com/en/">
-<meta property="og:title" content="Budayang AI Workstation: a dedicated Virtual PC or Mac mini that keeps your AI agents running 24/7">
-<meta property="og:description" content="One machine per person, never shared. Bangkok Virtual PC: 570 USDT a month (Claude Ultra billing included). Mac mini: from 169 USDT a month. Claude billing only: 399 USDT a month. Paid in USDT.">
-<meta property="og:image" content="https://budayangai.com/og-en.png?v=1">
+<meta property="og:title" content="Budayang AI Workstation: a dedicated Mac mini that keeps your AI agents running 24/7">
+<meta property="og:description" content="One machine per person, never shared. Mac mini: from 169 USDT a month, or 499 USDT with Claude Ultra billing included. Claude billing only: 399 USDT a month. Paid in USDT.">
+<meta property="og:image" content="https://budayangai.com/og-en.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -414,7 +414,7 @@ addEventListener('DOMContentLoaded', () => {
 .host .lead{margin-bottom:24px}
 .host-go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}
 .host-go .go{display:inline-flex;align-items:center;justify-content:center;width:auto;padding:0 28px;margin:0}
-@media(min-width:768px) and (max-width:959px){.pill{display:none}.links{gap:16px}}   /* 平板：页头一行放不下，先收起「曼谷节点预约中」 */
+@media(min-width:768px) and (max-width:959px){.pill{display:none}.links{gap:16px}}   /* 平板：页头一行放不下，先收起「Mac mini 预约中」 */
 @media(max-width:420px){.links{gap:10px}.links a{font-size:14px}}
 @media(max-width:359px){.links{gap:8px}.links a{font-size:13px}}
 @media(max-width:600px){.navin>.account-login{margin-left:auto}}
@@ -424,33 +424,20 @@ addEventListener('DOMContentLoaded', () => {
 <header class="nav"><div class="navin">
   <a class="brand" href="#pick" aria-label="Budayang AI Workstation"><svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><rect x="1" y="4" width="28" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23.5" cy="10" r="2.2" fill="#ffe600" stroke="currentColor" stroke-width="1"/></svg>Budayang<span class="tag">AI Workstation</span></a>
   <nav class="links" aria-label="Page navigation"><a href="#pick">Configure</a><a href="#connect">Connect</a><a href="#plans">Plans</a><a href="#rules">Accounts &amp; regions</a><a href="#host">Hosts</a><a href="faq.html">FAQ</a></nav>
-  <span class="pill"><i class="dot" aria-hidden="true"></i>Bangkok node now booking</span>
+  <span class="pill"><i class="dot" aria-hidden="true"></i>Mac mini now booking</span>
   <a class="account-login" href="https://pay.budayangai.com/login?lang=en" referrerpolicy="no-referrer">Log in</a><a class="lang" href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
 </div></header>
 <main>
-<section id="film" class="promo" aria-label="30-second film"><div class="promo-in">
-  <div class="pv">
-    <video id="pv" src="/promo-en.mp4?v=1" poster="/promo-en.jpg?v=1" muted autoplay loop playsinline preload="auto" aria-label="Budayang AI Workstation 30-second film"></video>
-    <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('pv');v.removeAttribute('autoplay');v.pause();v.controls=true}</script>
-    <button type="button" class="snd" id="snd" aria-pressed="false">Sound on</button>
-  </div>
-  <div class="pt">
-    <h2>Budayang in 30 seconds</h2>
-    <p class="lead">A Virtual PC in a Bangkok data center, or a Mac mini at a partner host&#39;s home. One machine per person, and your AI agents keep running around the clock. If your connection drops, the jobs on the machine keep going.</p>
-    <div class="pt-go"><a class="go" href="#pick">Configure yours</a><a class="pt-faq" href="faq.html">FAQ</a></div>
-  </div>
-</div></section>
 <section id="pick" class="band"><div class="wrap">
   <h1>An AI workstation that&#39;s yours alone</h1>
-  <p class="lead">A Virtual PC in a Bangkok data center, or a Mac mini at a partner host&#39;s home. One machine per person, and your AI agents keep running around the clock. Billed monthly and paid in USDT; send your quote to an advisor to order.</p>
+  <p class="lead">A Mac mini at a partner host&#39;s home, one machine per person, keeps your AI agents running around the clock. If your connection drops, the jobs on the machine keep going. Billed monthly and paid in USDT; send your quote to an advisor to order.</p>
   <div class="tool">
     <form class="ctl" id="f">
       <fieldset><legend>Plan</legend><div class="opts o2">
-        <label class="opt"><input type="radio" name="device" value="vm" id="dev-vm" checked><span><b>Virtual PC</b><small>Bangkok data center</small><small class="sp">15 vCPU · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">570 USDT / month</small></span></label>
-        <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu"><span><b>Mac mini + Claude billing</b><small>At a partner host&#39;s home</small><small class="sp">12-core · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">499 USDT / month</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu" checked><span><b>Mac mini + Claude billing</b><small>At a partner host&#39;s home</small><small class="sp">12-core · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">499 USDT / month</small></span></label>
         <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>At a partner host&#39;s home</small><small class="sp">12-core · 16 GB · 256 GB</small><small>No Claude billing</small><small class="pr">169 USDT / month</small></span></label>
         <label class="opt"><input type="radio" name="device" value="ultra" id="dev-ultra"><span><b>Claude billing only</b><small>No computer</small><small>Use your own computer</small><small>Claude Ultra billing</small><small class="pr">399 USDT / month</small></span></label>
-      </div><p class="note" id="plan-note">Hosted in Bangkok. One machine per person, used only by you. Billed monthly in advance; no discounts for now.</p></fieldset>
+      </div><p class="note" id="plan-note">At a partner host&#39;s home. One machine per person, used only by you. Under Apple&#39;s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.</p></fieldset>
       <fieldset><legend>Quantity</legend>
         <div class="qty"><button type="button" id="minus" aria-label="Decrease">−</button><input id="qty" type="number" inputmode="numeric" min="1" max="20" value="1" aria-label="Quantity"><button type="button" id="plus" aria-label="Increase">+</button><span id="unit">machine</span></div>
         <p class="note" id="qty-note">Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.</p>
@@ -458,13 +445,13 @@ addEventListener('DOMContentLoaded', () => {
     </form>
     <div class="side">
       <div class="fig" id="fig">
-        <svg id="rack" role="img" aria-label="Diagram of the Bangkok rack, with your machine in yellow"></svg>
-        <div class="figtxt"><small>Total</small><b id="total">570<span class="cur"> USDT</span></b><p id="s1">570 USDT per month</p><p id="s2">Paid monthly in advance. Don&#39;t renew and it stops next month.</p><p class="live"><i class="dot" aria-hidden="true"></i><span>Bangkok time <span id="clock">--:--:--</span> · <span id="live-t">Machines run 24/7</span></span></p></div>
+        <svg id="rack" role="img" aria-label="Diagram of your Mac mini, in yellow"></svg>
+        <div class="figtxt"><small>Total</small><b id="total">499<span class="cur"> USDT</span></b><p id="s1">499 USDT per month</p><p id="s2">Paid monthly in advance. Don&#39;t renew and it stops next month.</p><p class="live"><i class="dot" aria-hidden="true"></i><span>Bangkok time <span id="clock">--:--:--</span> · <span id="live-t">Machines run 24/7</span></span></p></div>
       </div>
       <div class="res" id="res">
         <h3>Quote breakdown</h3>
         <table class="lines"><tbody id="lines"></tbody></table>
-        <label class="agree" id="agreebox"><input type="checkbox" id="agree"><span>I confirm that the users live in a region where the AI service is supported, such as Thailand, Singapore or Malaysia; that each AI account is opened with the user&#39;s own email, held in their own name and never shared or lent; and that the company is not controlled by individuals or companies in unsupported regions such as mainland China, Hong Kong, Macau or Russia. <span id="agree-mac" hidden>The rented Mac mini will be used only for software development, in line with Apple&#39;s <a href="https://www.apple.com/legal/sla/" target="_blank" rel="noopener">macOS license agreement</a>.</span></span></label>
+        <label class="agree" id="agreebox"><input type="checkbox" id="agree"><span>I confirm that the users live in a region where the AI service is supported, such as Thailand, Singapore or Malaysia; that each AI account is opened with the user&#39;s own email, held in their own name and never shared or lent; and that the company is not controlled by individuals or companies in unsupported regions such as mainland China, Hong Kong, Macau or Russia. <span id="agree-mac">The rented Mac mini will be used only for software development, in line with Apple&#39;s <a href="https://www.apple.com/legal/sla/" target="_blank" rel="noopener">macOS license agreement</a>.</span></span></label>
         <p class="err" id="err" hidden>Tick the box above before sending your quote to an advisor.</p>
         <a class="go" id="wa" hidden target="_blank" rel="noopener">Order via WhatsApp</a>
         <a class="go" id="tg" hidden target="_blank" rel="noopener">Order via Telegram</a>
@@ -485,27 +472,26 @@ addEventListener('DOMContentLoaded', () => {
 </div></section>
 
 <section id="connect" class="band conn"><div class="wrap">
-  <h2>Two ways to connect, both only to your own machine</h2>
+  <h2>Remote access, only to your own machine</h2>
   <div class="cols3 two">
     <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="scr" x="8" y="5" width="104" height="52" rx="6"/><rect class="stand" x="52" y="58" width="16" height="6"/><rect class="stand" x="40" y="64" width="40" height="3" rx="1.5"/><rect class="ln" x="17" y="14" width="44" height="5" rx="2"/><rect class="ln" x="17" y="24" width="62" height="5" rx="2"/><rect class="ln" x="17" y="34" width="32" height="5" rx="2"/><path class="cursor" d="M0 0V14L4 10.5L7 16.5L9.4 15.4L6.5 9.6H11.5Z"/></svg><h3>RustDesk app</h3><p>Works on Windows, Mac, Android and iPhone. Enter the machine ID and password to see the desktop, just like TeamViewer. Connections go through our own servers with end-to-end encryption, never public servers.</p></div>
-    <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="term" x="4" y="6" width="112" height="58" rx="6"/><circle class="tb" cx="14" cy="15" r="2.5"/><circle class="tb" cx="22" cy="15" r="2.5"/><circle class="tb" cx="30" cy="15" r="2.5"/><text class="tt" x="14" y="44">$ claude</text><rect class="caret" x="84" y="33" width="8" height="14"/></svg><h3>SSH terminal</h3><p>For coding and running command-line agents like Claude Code, a direct terminal connection uses the least data. If your connection drops, the jobs on the machine keep going. SSH is available on Virtual PCs only for now; Mac minis use RustDesk.</p></div>
+    <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="term" x="4" y="6" width="112" height="58" rx="6"/><circle class="tb" cx="14" cy="15" r="2.5"/><circle class="tb" cx="22" cy="15" r="2.5"/><circle class="tb" cx="30" cy="15" r="2.5"/><text class="tt" x="14" y="44">$ claude</text><rect class="caret" x="84" y="33" width="8" height="14"/></svg><h3>Keeps running when you disconnect</h3><p>If your connection drops or you close your laptop, agents like Claude Code keep running on the Mac mini. Reconnect and pick up where they are.</p></div>
   </div>
   <p class="note">If you prefer TeamViewer, you can install it yourself; you&#39;ll need your own commercial license.</p>
 </div></section>
 
 <section id="plans" class="band"><div class="wrap">
-  <h2>Four plans, all monthly and paid in USDT</h2>
+  <h2>Three plans, all monthly and paid in USDT</h2>
   <div class="scroll"><table class="plans stack">
     <thead><tr><th>Plan</th><th>Specs</th><th>Best for</th><th class="num">Monthly fee</th></tr></thead>
     <tbody>
-      <tr><td data-l="Plan"><b>Virtual PC</b></td><td data-l="Specs">Bangkok data center, 15 vCPU, 16 GB RAM, 256 GB disk, Claude Ultra billing included</td><td data-l="Best for">One person or one role, with agents running all day</td><td data-l="Monthly fee" class="num">570 USDT / machine</td></tr>
       <tr><td data-l="Plan"><b>Mac mini + Claude billing</b></td><td data-l="Specs">At a partner host&#39;s home, 12-core, 16 GB RAM, 256 GB disk, Claude Ultra billing included</td><td data-l="Best for">Coding and building Apple apps, when you need a Mac and Claude</td><td data-l="Monthly fee" class="num">499 USDT / machine</td></tr>
       <tr><td data-l="Plan"><b>Mac mini</b></td><td data-l="Specs">At a partner host&#39;s home, 12-core, 16 GB RAM, 256 GB disk, no Claude billing</td><td data-l="Best for">Coding and building Apple apps, paying for Claude yourself</td><td data-l="Monthly fee" class="num">169 USDT / machine</td></tr>
       <tr><td data-l="Plan"><b>Claude billing only</b></td><td data-l="Specs">Claude Ultra billing, no computer</td><td data-l="Best for">You have a computer and just need Claude Ultra</td><td data-l="Monthly fee" class="num">399 USDT / account</td></tr>
     </tbody>
   </table></div>
-  <p class="note">The Virtual PC, Mac mini + Claude billing and Claude billing only plans include billing for one Claude Ultra account (held in the user&#39;s own name), taxes and the billing service fee. The Mac mini plan on its own does not include Claude billing.</p>
-  <ul class="incl"><li>Virtual PCs are hosted in a Bangkok data center</li><li>Encrypted remote access with RustDesk (plus SSH on Virtual PCs)</li><li>Automatic alerts if a machine goes offline</li><li>Human support every day, 10:00–22:00 Bangkok time</li><li>Free repair or replacement if something breaks</li><li>Your data is kept for 7 days after your rental ends</li></ul>
+  <p class="note">The Mac mini + Claude billing and Claude billing only plans include billing for one Claude Ultra account (held in the user&#39;s own name), taxes and the billing service fee. The Mac mini plan on its own does not include Claude billing.</p>
+  <ul class="incl"><li>Encrypted remote access with RustDesk</li><li>Automatic alerts if a machine goes offline</li><li>Human support every day, 10:00–22:00 Bangkok time</li><li>Free repair or replacement if something breaks</li><li>Your data is kept for 7 days after your rental ends</li></ul>
 </div></section>
 
 <section id="rules" class="band rules"><div class="wrap">
@@ -536,40 +522,24 @@ addEventListener('DOMContentLoaded', () => {
   <p>Claude, ChatGPT, Mac mini, macOS, RustDesk, TeamViewer and other names belong to their respective companies. This service is not affiliated with them.</p>
 </div></footer>
 
-<div class="bar" id="bar"><div><b id="bar-total">570 USDT</b><small id="bar-sub">570 USDT per month</small></div><button type="button" id="bar-go">Order</button></div>
+<div class="bar" id="bar"><div><b id="bar-total">499 USDT</b><small id="bar-sub">499 USDT per month</small></div><button type="button" id="bar-go">Order</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="sheet" id="sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="sheet-h"><h3 id="sheet-h">Press and hold to select all, then copy and send it to an advisor</h3><textarea id="sheet-t" readonly></textarea><button type="button" class="go" id="sheet-x">Close</button></div></div>
 
-<script id="film-js">
-(() => {
-  const v = document.getElementById('pv'), b = document.getElementById('snd'), sec = document.getElementById('film');
-  if (!v || !b || !sec) return;
-  const setSnd = on => { v.muted = !on; b.textContent = on ? 'Mute' : 'Sound on'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); };
-  const toggle = () => { if (v.muted) { setSnd(true); v.currentTime = 0; v.play().catch(() => {}); } else setSnd(false); };
-  b.addEventListener('click', toggle); v.addEventListener('click', toggle);
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([e]) => {
-      document.body.classList.toggle('promo-on', e.isIntersecting && e.intersectionRatio > 0.35);
-      if (e.isIntersecting) { if (v.autoplay || !v.muted) v.play().catch(() => {}); } else v.pause();
-    }, {threshold: [0, 0.35, 0.6]}).observe(sec);
-  }
-})();
-</script>
 <script id="pricing">
 const P = (() => {
-  const PRICE = {vm: 570, macu: 499, mac: 169, ultra: 399};       // 跟后台的四个配套一致（USDT / 月）
-  const NAME = {vm: 'Virtual PC (15 vCPU / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
-    macu: 'Mac mini + Claude billing (12-core / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
+  const PRICE = {macu: 499, mac: 169, ultra: 399};       // 跟后台在卖的三个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
+  const NAME = {macu: 'Mac mini + Claude billing (12-core / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
     mac: 'Mac mini (12-core / 16 GB RAM / 256 GB disk, no Claude billing)',
     ultra: 'Claude billing only (Claude Ultra billing, no computer)'};
-  const UNIT = {vm: ['machine', 'machines'], macu: ['machine', 'machines'], mac: ['machine', 'machines'], ultra: ['account', 'accounts']};
+  const UNIT = {macu: ['machine', 'machines'], mac: ['machine', 'machines'], ultra: ['account', 'accounts']};
   const num = n => n.toLocaleString('en-US'), usdt = n => num(n) + ' USDT';
   function quote(c) {
-    const k = PRICE[c.k] ? c.k : 'vm', total = PRICE[k] * c.qty;
+    const k = PRICE[c.k] ? c.k : 'macu', total = PRICE[k] * c.qty;
     return {k, u: UNIT[k][c.qty === 1 ? 0 : 1], m: 1, unit: PRICE[k], total, perMonth: total, machines: c.qty, mac: k === 'mac' || k === 'macu'};
   }
   function planText(c, q) {
-    const where = q.k === 'vm' ? 'Data center: Bangkok' : q.mac ? 'Machine: Mac mini at a partner host\'s home' : null;
+    const where = q.mac ? 'Machine: Mac mini at a partner host\'s home' : null;
     const ultra = q.k === 'mac' ? 'Claude Ultra: billing not included'
       : q.k === 'ultra' ? `Claude Ultra: billing for ${c.qty} ${q.u} (each in the user's own name)`
       : 'Claude Ultra: billing for one account per machine (in the user\'s own name)';
@@ -586,67 +556,23 @@ const P = (() => {
   const CONFIG = {whatsapp: '60133501168', telegram: 'NessEntertainment'};  // 顾问联系方式：WhatsApp 带国家码不带加号，Telegram 填用户名不带 @；都空着就只显示复制按钮
   const $ = id => document.getElementById(id), f = $('f'), qtyEl = $('qty'), svg = $('rack');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const r1 = v => Math.round(v * 10) / 10, RW = 11.4, GAP = 2.4, RH = 10.6;
+  const r1 = v => Math.round(v * 10) / 10;
   let cur = null, prev = 0, seed = 7;
   const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   const blinkStyle = () => `--d:${(1.8 + rnd() * 2.6).toFixed(2)}s;--o:${(-rnd() * 4).toFixed(2)}s`;
   const val = n => (f.querySelector(`input[name=${n}]:checked`) || {}).value;
   const clampQty = () => Math.min(20, Math.max(1, parseInt(qtyEl.value, 10) || 1));
-  const read = () => ({k: val('device') || 'vm', qty: clampQty()});
-  const NOTE = {vm: 'Hosted in Bangkok. One machine per person, used only by you. Billed monthly in advance; no discounts for now.',
-    macu: 'At a partner host\'s home. One machine per person, used only by you. Under Apple\'s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.',
+  const read = () => ({k: val('device') || 'macu', qty: clampQty()});
+  const NOTE = {macu: 'At a partner host\'s home. One machine per person, used only by you. Under Apple\'s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.',
     mac: 'At a partner host\'s home. One machine per person, used only by you. Under Apple\'s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.',
     ultra: 'No computer included. Your Claude account is opened with your own email and held in your name; we pay the official fee for you every month and never touch your password.'};
-  const QNOTE = {vm: 'Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.',
-    macu: 'Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.',
+  const QNOTE = {macu: 'Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.',
     mac: 'Claude billing not included; for that, choose “Mac mini + Claude billing”. For more than 20, ask about an enterprise plan.',
     ultra: 'One billing per account. For more than 20 accounts, ask about an enterprise plan.'};
-  const LINE = {vm: 'Claude Ultra billing for one account per machine', macu: 'Mac mini, Claude Ultra billing for one account per machine',
+  const LINE = {macu: 'Mac mini, Claude Ultra billing for one account per machine',
     mac: 'Mac mini, no Claude billing', ultra: 'Claude Ultra billing, no computer'};
-  const ARIA = {vm: 'Diagram of the Bangkok rack, with your machine in yellow', macu: 'Diagram of your Mac mini, in yellow',
+  const ARIA = {macu: 'Diagram of your Mac mini, in yellow',
     mac: 'Diagram of your Mac mini, in yellow', ultra: 'Diagram of your billed accounts, in yellow'};
-
-  function mini(x, y, w, h, n, q) {
-    const a = `x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" rx="${r1(.16 * h)}"`;
-    if (n >= q.machines) return `<rect class="mini empty" ${a}/>`;
-    return `<g class="${n >= prev ? 'new' : 'old'}"><rect class="mine" ${a}/><circle class="led" style="${blinkStyle()}" cx="${r1(x + w * .88)}" cy="${r1(y + h / 2)}" r="${r1(Math.max(1.6, h * .07))}"/></g>`;
-  }
-
-  function rack(W, H, q, wide) {                      // 虚拟电脑：曼谷机柜，空位画虚线
-    const racks = q.machines > 12 ? 2 : 1;
-    const tx = svg.nextElementSibling;   // 合计文字块：窄屏时按它的实际高度给机柜让位
-    const top = wide ? 16 : tx.offsetTop + tx.offsetHeight + 14, left = wide ? W * .55 : 16, bottom = 56;
-    const U = Math.min((H - top - bottom) / RH, (W - left - 16) / (racks * RW + (racks - 1) * GAP));
-    const tw = (racks * RW + (racks - 1) * GAP) * U;
-    const x0 = left + (W - left - 16 - tw) / 2, y0 = top + (H - top - bottom - RH * U) / 2;
-    let o = '<defs><linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>';
-    let n = 0;
-    for (let r = 0; r < racks; r++) {
-      const rx = x0 + r * (RW + GAP) * U, ix = rx + .95 * U, iw = (RW - 1.9) * U, pw = (iw - .9 * U) / 12;
-      o += `<rect class="frame" x="${r1(rx)}" y="${r1(y0)}" width="${r1(RW * U)}" height="${r1(RH * U)}" rx="${r1(.25 * U)}"/>`;
-      for (const ox of [.3, RW - .8]) o += `<rect class="rail" x="${r1(rx + ox * U)}" y="${r1(y0 + .3 * U)}" width="${r1(.5 * U)}" height="${r1(10 * U)}"/>`;
-      o += `<rect class="unit" x="${r1(ix)}" y="${r1(y0 + .35 * U)}" width="${r1(iw)}" height="${r1(.85 * U)}" rx="${r1(.12 * U)}"/>`;
-      for (let p = 0; p < 12; p++) {
-        const px = ix + .45 * U + p * pw;
-        o += `<rect class="port" x="${r1(px)}" y="${r1(y0 + .66 * U)}" width="${r1(pw * .55)}" height="${r1(.3 * U)}"/>`;
-        o += `<rect class="act${p % 4 === 3 ? ' amb' : ''}" style="${blinkStyle()}" x="${r1(px)}" y="${r1(y0 + .47 * U)}" width="${r1(pw * .55)}" height="${r1(Math.max(1.2, .1 * U))}"/>`;
-      }
-      const mh = 1.12 * U, mw = mh * 2.54, g = (iw - 3 * mw) / 4;
-      for (let s = 0; s < 4; s++) {
-        const pl = y0 + 1.3 * U + (s + 1) * 2 * U - .1 * U;
-        o += `<rect class="shelf" x="${r1(ix)}" y="${r1(pl)}" width="${r1(iw)}" height="${r1(.1 * U)}"/>`;
-        for (let k = 0; k < 3; k++, n++) o += mini(ix + g + k * (mw + g), pl - mh, mw, mh, n, q);
-      }
-      const py = y0 + 9.4 * U;
-      o += `<rect class="unit" x="${r1(ix)}" y="${r1(py)}" width="${r1(iw)}" height="${r1(.8 * U)}" rx="${r1(.12 * U)}"/>`;
-      for (let p = 0; p < 8; p++) o += `<circle class="port" cx="${r1(ix + iw * (p + .5) / 8)}" cy="${r1(py + .4 * U)}" r="${r1(.17 * U)}"/>`;
-      o += `<rect class="sweep" style="--h:${r1(8.4 * U)}px" x="${r1(ix)}" y="${r1(y0 + .3 * U)}" width="${r1(iw)}" height="${r1(1.4 * U)}" fill="url(#sw)"/>`;
-    }
-    const key = `Your ${q.machines} ${q.u}`, sub = 'Bangkok data center';
-    const kx = r1(wide ? 20 : x0), ky = r1(H - 34);
-    o += `<rect class="mine" x="${kx}" y="${r1(ky - 13)}" width="14" height="14" rx="3"/><text class="key" x="${r1(kx + 22)}" y="${ky}">${key}</text><text class="cap" x="${kx}" y="${r1(ky + 22)}">${sub}</text>`;
-    return o;
-  }
 
   function grid(W, H, q, wide) {                      // Mac mini（正面）或代付账号：一格一个，只画你的
     const tx = svg.nextElementSibling, n = q.machines, mac = q.mac;
@@ -681,7 +607,7 @@ const P = (() => {
     if (!W || !H) return;
     seed = 7;
     const {q} = cur, wide = W >= 520;
-    svg.innerHTML = q.k === 'vm' ? rack(W, H, q, wide) : grid(W, H, q, wide);
+    svg.innerHTML = grid(W, H, q, wide);
     prev = q.machines;
   }
 

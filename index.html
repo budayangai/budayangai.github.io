@@ -4,12 +4,12 @@
 <meta charset="utf-8"><script>(function(){var K='bdy_lang',en=location.pathname.indexOf('/en/')===0,s=null;try{s=localStorage.getItem(K)}catch(e){}var b=/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent);var l=((navigator.languages&&navigator.languages[0])||navigator.language||'zh').toLowerCase();var want=s||(b?null:(l.indexOf('zh')===0?'zh':'en'));if(!en&&want==='en')location.replace('/en'+(location.pathname==='/index.html'?'/':location.pathname)+location.search+location.hash);else if(en&&s==='zh')location.replace((location.pathname.replace(/^\/en(\/index\.html)?/,'')||'/')+location.search+location.hash);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lang');if(a)try{localStorage.setItem(K,a.getAttribute('hreflang')==='en'?'en':'zh')}catch(x){}})})();</script><link rel="alternate" hreflang="zh-CN" href="https://budayangai.com/"><link rel="alternate" hreflang="en" href="https://budayangai.com/en/"><link rel="alternate" hreflang="x-default" href="https://budayangai.com/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>不打烊 AI 工作站</title>
-<meta name="description" content="独享 AI 工作站，AI 智能体 24 小时不停：曼谷机房的虚拟电脑每月 570 USDT（含 Claude Ultra 代付），合作机主家里的 Mac mini 每月 169 USDT 起，也可以只要 Claude Ultra 代付（每月 399 USDT）。USDT 结算。">
+<meta name="description" content="独享 Mac mini，AI 智能体 24 小时不停：合作机主家里的 Mac mini 每月 169 USDT，含 Claude Ultra 代付每月 499 USDT，也可以只要 Claude Ultra 代付（每月 399 USDT）。USDT 结算。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://budayangai.com/">
-<meta property="og:title" content="不打烊 AI 工作站：独享虚拟电脑或 Mac mini，AI 智能体 24 小时不停">
-<meta property="og:description" content="一人一台独享。曼谷虚拟电脑每月 570 USDT（含 Claude Ultra 代付）；Mac mini 每月 169 USDT 起；只要代付每月 399 USDT。USDT 结算。">
-<meta property="og:image" content="https://budayangai.com/og.png?v=11">
+<meta property="og:title" content="不打烊 AI 工作站：独享 Mac mini，AI 智能体 24 小时不停">
+<meta property="og:description" content="一人一台独享。Mac mini 每月 169 USDT 起，含 Claude Ultra 代付每月 499 USDT；只要代付每月 399 USDT。USDT 结算。">
+<meta property="og:image" content="https://budayangai.com/og.png?v=12">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -414,7 +414,7 @@ addEventListener('DOMContentLoaded', () => {
 .host .lead{margin-bottom:24px}
 .host-go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px}
 .host-go .go{display:inline-flex;align-items:center;justify-content:center;width:auto;padding:0 28px;margin:0}
-@media(min-width:768px) and (max-width:959px){.pill{display:none}.links{gap:16px}}   /* 平板：页头一行放不下，先收起「曼谷节点预约中」 */
+@media(min-width:768px) and (max-width:959px){.pill{display:none}.links{gap:16px}}   /* 平板：页头一行放不下，先收起「Mac mini 预约中」 */
 @media(max-width:420px){.links{gap:10px}.links a{font-size:14px}}
 @media(max-width:359px){.links{gap:8px}.links a{font-size:13px}}
 @media(max-width:600px){.navin>.account-login{margin-left:auto}}
@@ -424,33 +424,20 @@ addEventListener('DOMContentLoaded', () => {
 <header class="nav"><div class="navin">
   <a class="brand" href="#pick" aria-label="不打烊 AI 工作站"><svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><rect x="1" y="4" width="28" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23.5" cy="10" r="2.2" fill="#ffe600" stroke="currentColor" stroke-width="1"/></svg>不打烊<span class="tag">AI 工作站</span></a>
   <nav class="links" aria-label="页面导航"><a href="#pick">选配</a><a href="#connect">连接方式</a><a href="#plans">方案</a><a href="#rules">账号与地区</a><a href="#host">机主</a><a href="faq.html">常见问题</a></nav>
-  <span class="pill"><i class="dot" aria-hidden="true"></i>曼谷节点预约中</span>
+  <span class="pill"><i class="dot" aria-hidden="true"></i>Mac mini 预约中</span>
   <a class="account-login" href="https://pay.budayangai.com/login" referrerpolicy="no-referrer">邮箱登录</a><a class="lang" href="/en/" hreflang="en" lang="en">EN</a>
 </div></header>
 <main>
-<section id="film" class="promo" aria-label="30 秒宣传片"><div class="promo-in">
-  <div class="pv">
-    <video id="pv" src="promo.mp4?v=15" poster="promo.jpg?v=15" muted autoplay loop playsinline preload="auto" aria-label="不打烊 AI 工作站 30 秒宣传片"></video>
-    <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('pv');v.removeAttribute('autoplay');v.pause();v.controls=true}</script>
-    <button type="button" class="snd" id="snd" aria-pressed="false">开声音</button>
-  </div>
-  <div class="pt">
-    <h2>30 秒看懂不打烊</h2>
-    <p class="lead">曼谷机房的虚拟电脑，或者合作机主家里的 Mac mini，一人一台独享，AI 智能体 24 小时不停。你这边断线了，机器上的任务照样在跑。</p>
-    <div class="pt-go"><a class="go" href="#pick">立即选配</a><a class="pt-faq" href="faq.html">常见问题</a></div>
-  </div>
-</div></section>
 <section id="pick" class="band"><div class="wrap">
   <h1>一台只属于你的 AI 工作站</h1>
-  <p class="lead">曼谷机房的虚拟电脑，或者合作机主家里的 Mac mini，一人一台独享，AI 智能体 24 小时不停。月付，全部用 USDT 结算，发给顾问就能下单。</p>
+  <p class="lead">合作机主家里的 Mac mini，一人一台独享，AI 智能体 24 小时不停。你这边断线了，机器上的任务照样在跑。月付，全部用 USDT 结算，发给顾问就能下单。</p>
   <div class="tool">
     <form class="ctl" id="f">
       <fieldset><legend>配套</legend><div class="opts o2">
-        <label class="opt"><input type="radio" name="device" value="vm" id="dev-vm" checked><span><b>虚拟电脑</b><small>曼谷机房</small><small class="sp">15 vCPU · 16 GB · 256 GB</small><small>含 Claude Ultra 代付</small><small class="pr">570 USDT / 月</small></span></label>
-        <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu"><span><b>Mac mini + 代付</b><small>合作机主家里</small><small class="sp">12 核 · 16 GB · 256 GB</small><small>含 Claude Ultra 代付</small><small class="pr">499 USDT / 月</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu" checked><span><b>Mac mini + 代付</b><small>合作机主家里</small><small class="sp">12 核 · 16 GB · 256 GB</small><small>含 Claude Ultra 代付</small><small class="pr">499 USDT / 月</small></span></label>
         <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>合作机主家里</small><small class="sp">12 核 · 16 GB · 256 GB</small><small>不含代付</small><small class="pr">169 USDT / 月</small></span></label>
         <label class="opt"><input type="radio" name="device" value="ultra" id="dev-ultra"><span><b>只要代付</b><small>不含电脑</small><small>用你自己的电脑</small><small>Claude Ultra 代付</small><small class="pr">399 USDT / 月</small></span></label>
-      </div><p class="note" id="plan-note">放在曼谷机房，一人一台，只给你用。月付，按月预付，暂时不打折。</p></fieldset>
+      </div><p class="note" id="plan-note">放在合作机主家里，一人一台，只给你用。按 Apple 的 macOS 许可，出租的 Mac 只能用来做软件开发：写程序、编译、测试。</p></fieldset>
       <fieldset><legend>数量</legend>
         <div class="qty"><button type="button" id="minus" aria-label="减少">−</button><input id="qty" type="number" inputmode="numeric" min="1" max="20" value="1" aria-label="数量"><button type="button" id="plus" aria-label="增加">+</button><span id="unit">台</span></div>
         <p class="note" id="qty-note">每台含一个 Claude Ultra 账号的代付。超过 20 台按企业方案另谈。</p>
@@ -458,13 +445,13 @@ addEventListener('DOMContentLoaded', () => {
     </form>
     <div class="side">
       <div class="fig" id="fig">
-        <svg id="rack" role="img" aria-label="曼谷机柜示意图，你的机器以黄色标出"></svg>
-        <div class="figtxt"><small>合计</small><b id="total">570<span class="cur"> USDT</span></b><p id="s1">每月 570 USDT</p><p id="s2">按月预付，下个月不续就停</p><p class="live"><i class="dot" aria-hidden="true"></i><span>曼谷现在 <span id="clock">--:--:--</span> · <span id="live-t">机器 24 小时不关机</span></span></p></div>
+        <svg id="rack" role="img" aria-label="Mac mini 示意图，你的机器以黄色标出"></svg>
+        <div class="figtxt"><small>合计</small><b id="total">499<span class="cur"> USDT</span></b><p id="s1">每月 499 USDT</p><p id="s2">按月预付，下个月不续就停</p><p class="live"><i class="dot" aria-hidden="true"></i><span>曼谷现在 <span id="clock">--:--:--</span> · <span id="live-t">机器 24 小时不关机</span></span></p></div>
       </div>
       <div class="res" id="res">
         <h3>报价明细</h3>
         <table class="lines"><tbody id="lines"></tbody></table>
-        <label class="agree" id="agreebox"><input type="checkbox" id="agree"><span>我确认：使用者常驻在 AI 服务支持的地区，例如泰国、新加坡、马来西亚；AI 账号用本人邮箱开通、在本人名下，不共享、不转借；公司不由中国大陆、港澳、俄罗斯等不支持地区的个人或公司控股。<span id="agree-mac" hidden>租的 Mac mini 只用来做软件开发，并遵守 Apple 的 <a href="https://www.apple.com/legal/sla/" target="_blank" rel="noopener">macOS 许可协议</a>。</span></span></label>
+        <label class="agree" id="agreebox"><input type="checkbox" id="agree"><span>我确认：使用者常驻在 AI 服务支持的地区，例如泰国、新加坡、马来西亚；AI 账号用本人邮箱开通、在本人名下，不共享、不转借；公司不由中国大陆、港澳、俄罗斯等不支持地区的个人或公司控股。<span id="agree-mac">租的 Mac mini 只用来做软件开发，并遵守 Apple 的 <a href="https://www.apple.com/legal/sla/" target="_blank" rel="noopener">macOS 许可协议</a>。</span></span></label>
         <p class="err" id="err" hidden>先勾上面这一项，才能发给顾问。</p>
         <a class="go" id="wa" hidden target="_blank" rel="noopener">用 WhatsApp 发给顾问下单</a>
         <a class="go" id="tg" hidden target="_blank" rel="noopener">用 Telegram 发给顾问下单</a>
@@ -485,27 +472,26 @@ addEventListener('DOMContentLoaded', () => {
 </div></section>
 
 <section id="connect" class="band conn"><div class="wrap">
-  <h2>两种连法，都只连得到你自己那台</h2>
+  <h2>远程连接：只连得到你自己那台</h2>
   <div class="cols3 two">
     <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="scr" x="8" y="5" width="104" height="52" rx="6"/><rect class="stand" x="52" y="58" width="16" height="6"/><rect class="stand" x="40" y="64" width="40" height="3" rx="1.5"/><rect class="ln" x="17" y="14" width="44" height="5" rx="2"/><rect class="ln" x="17" y="24" width="62" height="5" rx="2"/><rect class="ln" x="17" y="34" width="32" height="5" rx="2"/><path class="cursor" d="M0 0V14L4 10.5L7 16.5L9.4 15.4L6.5 9.6H11.5Z"/></svg><h3>RustDesk 应用</h3><p>Windows、Mac、安卓、iPhone 都能装。输入机器编号和密码就能看到桌面，用法跟 TeamViewer 一样；连接走我们自建的服务器，端到端加密，不用公共服务器。</p></div>
-    <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="term" x="4" y="6" width="112" height="58" rx="6"/><circle class="tb" cx="14" cy="15" r="2.5"/><circle class="tb" cx="22" cy="15" r="2.5"/><circle class="tb" cx="30" cy="15" r="2.5"/><text class="tt" x="14" y="44">$ claude</text><rect class="caret" x="84" y="33" width="8" height="14"/></svg><h3>SSH 终端</h3><p>写代码、跑 Claude Code 这类命令行智能体，用终端直连最省流量。你这边断线了，机器上的任务照样在跑。目前只有虚拟电脑开 SSH，Mac mini 用 RustDesk。</p></div>
+    <div><svg class="ico" viewBox="0 0 120 72" aria-hidden="true"><rect class="term" x="4" y="6" width="112" height="58" rx="6"/><circle class="tb" cx="14" cy="15" r="2.5"/><circle class="tb" cx="22" cy="15" r="2.5"/><circle class="tb" cx="30" cy="15" r="2.5"/><text class="tt" x="14" y="44">$ claude</text><rect class="caret" x="84" y="33" width="8" height="14"/></svg><h3>断线也不停</h3><p>你这边断网、合上电脑都没关系，Claude Code 这类智能体在 Mac mini 上照样跑，连回来接着看。</p></div>
   </div>
   <p class="note">习惯用 TeamViewer 也可以自己装，它的商业授权需要你自备。</p>
 </div></section>
 
 <section id="plans" class="band"><div class="wrap">
-  <h2>四种配套，都是月付、USDT 结算</h2>
+  <h2>三种配套，都是月付、USDT 结算</h2>
   <div class="scroll"><table class="plans stack">
     <thead><tr><th>方案</th><th>配置</th><th>适合谁</th><th class="num">月费</th></tr></thead>
     <tbody>
-      <tr><td data-l="方案"><b>虚拟电脑</b></td><td data-l="配置">曼谷机房，15 vCPU，16 GB 内存，256 GB 硬盘，含 Claude Ultra 代付</td><td data-l="适合谁">一个人或一个岗位，智能体全天在跑</td><td data-l="月费" class="num">570 USDT / 台</td></tr>
       <tr><td data-l="方案"><b>Mac mini + 代付</b></td><td data-l="配置">合作机主家里，12 核，16 GB 内存，256 GB 硬盘，含 Claude Ultra 代付</td><td data-l="适合谁">写程序、做苹果 App，要 Mac 也要 Claude</td><td data-l="月费" class="num">499 USDT / 台</td></tr>
       <tr><td data-l="方案"><b>Mac mini</b></td><td data-l="配置">合作机主家里，12 核，16 GB 内存，256 GB 硬盘，不含代付</td><td data-l="适合谁">写程序、做苹果 App，Claude 自己付</td><td data-l="月费" class="num">169 USDT / 台</td></tr>
       <tr><td data-l="方案"><b>只要代付</b></td><td data-l="配置">Claude Ultra 代付，不含电脑</td><td data-l="适合谁">自己有电脑，只要 Claude Ultra</td><td data-l="月费" class="num">399 USDT / 个</td></tr>
     </tbody>
   </table></div>
-  <p class="note">虚拟电脑、Mac mini + 代付、只要代付，月费都已含一个 Claude Ultra 账号的代付（账号在使用者本人名下）、税费和代付服务费；单租 Mac mini 不含代付。</p>
-  <ul class="incl"><li>虚拟电脑在曼谷数据中心托管</li><li>加密远程连接：RustDesk（虚拟电脑另有 SSH）</li><li>机器离线自动告警</li><li>人工支持每天 10:00–22:00（曼谷时间）</li><li>出故障免费修复或换一台</li><li>租约结束先保留你的资料 7 天</li></ul>
+  <p class="note">Mac mini + 代付、只要代付，月费都已含一个 Claude Ultra 账号的代付（账号在使用者本人名下）、税费和代付服务费；单租 Mac mini 不含代付。</p>
+  <ul class="incl"><li>加密远程连接：RustDesk</li><li>机器离线自动告警</li><li>人工支持每天 10:00–22:00（曼谷时间）</li><li>出故障免费修复或换一台</li><li>租约结束先保留你的资料 7 天</li></ul>
 </div></section>
 
 <section id="rules" class="band rules"><div class="wrap">
@@ -536,40 +522,24 @@ addEventListener('DOMContentLoaded', () => {
   <p>Claude、ChatGPT、Mac mini、macOS、RustDesk、TeamViewer 等名称属于各自的公司。本服务与这些公司没有关联。</p>
 </div></footer>
 
-<div class="bar" id="bar"><div><b id="bar-total">570 USDT</b><small id="bar-sub">每月 570 USDT</small></div><button type="button" id="bar-go">下单</button></div>
+<div class="bar" id="bar"><div><b id="bar-total">499 USDT</b><small id="bar-sub">每月 499 USDT</small></div><button type="button" id="bar-go">下单</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="sheet" id="sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="sheet-h"><h3 id="sheet-h">长按全选，复制后发给顾问</h3><textarea id="sheet-t" readonly></textarea><button type="button" class="go" id="sheet-x">关闭</button></div></div>
 
-<script id="film-js">
-(() => {
-  const v = document.getElementById('pv'), b = document.getElementById('snd'), sec = document.getElementById('film');
-  if (!v || !b || !sec) return;
-  const setSnd = on => { v.muted = !on; b.textContent = on ? '静音' : '开声音'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); };
-  const toggle = () => { if (v.muted) { setSnd(true); v.currentTime = 0; v.play().catch(() => {}); } else setSnd(false); };
-  b.addEventListener('click', toggle); v.addEventListener('click', toggle);
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([e]) => {
-      document.body.classList.toggle('promo-on', e.isIntersecting && e.intersectionRatio > 0.35);
-      if (e.isIntersecting) { if (v.autoplay || !v.muted) v.play().catch(() => {}); } else v.pause();
-    }, {threshold: [0, 0.35, 0.6]}).observe(sec);
-  }
-})();
-</script>
 <script id="pricing">
 const P = (() => {
-  const PRICE = {vm: 570, macu: 499, mac: 169, ultra: 399};       // 跟后台的四个配套一致（USDT / 月）
-  const NAME = {vm: '虚拟电脑（15 vCPU / 16 GB 内存 / 256 GB 硬盘，含 Claude Ultra 代付）',
-    macu: 'Mac mini + 代付（12 核 / 16 GB 内存 / 256 GB 硬盘，含 Claude Ultra 代付）',
+  const PRICE = {macu: 499, mac: 169, ultra: 399};       // 跟后台在卖的三个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
+  const NAME = {macu: 'Mac mini + 代付（12 核 / 16 GB 内存 / 256 GB 硬盘，含 Claude Ultra 代付）',
     mac: 'Mac mini（12 核 / 16 GB 内存 / 256 GB 硬盘，不含代付）',
     ultra: '只要代付（Claude Ultra 代付，不含电脑）'};
-  const UNIT = {vm: '台', macu: '台', mac: '台', ultra: '个'};
+  const UNIT = {macu: '台', mac: '台', ultra: '个'};
   const num = n => n.toLocaleString('en-US'), usdt = n => num(n) + ' USDT';
   function quote(c) {
-    const k = PRICE[c.k] ? c.k : 'vm', total = PRICE[k] * c.qty;
+    const k = PRICE[c.k] ? c.k : 'macu', total = PRICE[k] * c.qty;
     return {k, u: UNIT[k], m: 1, unit: PRICE[k], total, perMonth: total, machines: c.qty, mac: k === 'mac' || k === 'macu'};
   }
   function planText(c, q) {
-    const where = q.k === 'vm' ? '机房：曼谷' : q.mac ? '机器：合作机主家里的 Mac mini' : null;
+    const where = q.mac ? '机器：合作机主家里的 Mac mini' : null;
     const ultra = q.k === 'mac' ? 'Claude Ultra：不含代付'
       : q.k === 'ultra' ? `Claude Ultra：${c.qty} 个账号的代付（账号在使用者本人名下）`
       : 'Claude Ultra：每台含一个账号的代付（账号在使用者本人名下）';
@@ -586,67 +556,23 @@ const P = (() => {
   const CONFIG = {whatsapp: '60133501168', telegram: 'NessEntertainment'};  // 顾问联系方式：WhatsApp 带国家码不带加号，Telegram 填用户名不带 @；都空着就只显示复制按钮
   const $ = id => document.getElementById(id), f = $('f'), qtyEl = $('qty'), svg = $('rack');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const r1 = v => Math.round(v * 10) / 10, RW = 11.4, GAP = 2.4, RH = 10.6;
+  const r1 = v => Math.round(v * 10) / 10;
   let cur = null, prev = 0, seed = 7;
   const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   const blinkStyle = () => `--d:${(1.8 + rnd() * 2.6).toFixed(2)}s;--o:${(-rnd() * 4).toFixed(2)}s`;
   const val = n => (f.querySelector(`input[name=${n}]:checked`) || {}).value;
   const clampQty = () => Math.min(20, Math.max(1, parseInt(qtyEl.value, 10) || 1));
-  const read = () => ({k: val('device') || 'vm', qty: clampQty()});
-  const NOTE = {vm: '放在曼谷机房，一人一台，只给你用。月付，按月预付，暂时不打折。',
-    macu: '放在合作机主家里，一人一台，只给你用。按 Apple 的 macOS 许可，出租的 Mac 只能用来做软件开发：写程序、编译、测试。',
+  const read = () => ({k: val('device') || 'macu', qty: clampQty()});
+  const NOTE = {macu: '放在合作机主家里，一人一台，只给你用。按 Apple 的 macOS 许可，出租的 Mac 只能用来做软件开发：写程序、编译、测试。',
     mac: '放在合作机主家里，一人一台，只给你用。按 Apple 的 macOS 许可，出租的 Mac 只能用来做软件开发：写程序、编译、测试。',
     ultra: '不含电脑。Claude 账号用你本人的邮箱开通、在你名下，我们每月替你付官方月费，你的密码我们不碰。'};
-  const QNOTE = {vm: '每台含一个 Claude Ultra 账号的代付。超过 20 台按企业方案另谈。',
-    macu: '每台含一个 Claude Ultra 账号的代付。超过 20 台按企业方案另谈。',
+  const QNOTE = {macu: '每台含一个 Claude Ultra 账号的代付。超过 20 台按企业方案另谈。',
     mac: '不含 Claude 代付，要代付就选「Mac mini + 代付」。超过 20 台按企业方案另谈。',
     ultra: '一个账号一份代付。超过 20 个按企业方案另谈。'};
-  const LINE = {vm: '每台含一个 Claude Ultra 账号的代付', macu: 'Mac mini，每台含一个 Claude Ultra 账号的代付',
+  const LINE = {macu: 'Mac mini，每台含一个 Claude Ultra 账号的代付',
     mac: 'Mac mini，不含代付', ultra: 'Claude Ultra 代付，不含电脑'};
-  const ARIA = {vm: '曼谷机柜示意图，你的机器以黄色标出', macu: 'Mac mini 示意图，你的机器以黄色标出',
+  const ARIA = {macu: 'Mac mini 示意图，你的机器以黄色标出',
     mac: 'Mac mini 示意图，你的机器以黄色标出', ultra: '代付账号示意图，你的账号以黄色标出'};
-
-  function mini(x, y, w, h, n, q) {
-    const a = `x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(h)}" rx="${r1(.16 * h)}"`;
-    if (n >= q.machines) return `<rect class="mini empty" ${a}/>`;
-    return `<g class="${n >= prev ? 'new' : 'old'}"><rect class="mine" ${a}/><circle class="led" style="${blinkStyle()}" cx="${r1(x + w * .88)}" cy="${r1(y + h / 2)}" r="${r1(Math.max(1.6, h * .07))}"/></g>`;
-  }
-
-  function rack(W, H, q, wide) {                      // 虚拟电脑：曼谷机柜，空位画虚线
-    const racks = q.machines > 12 ? 2 : 1;
-    const tx = svg.nextElementSibling;   // 合计文字块：窄屏时按它的实际高度给机柜让位
-    const top = wide ? 16 : tx.offsetTop + tx.offsetHeight + 14, left = wide ? W * .55 : 16, bottom = 56;
-    const U = Math.min((H - top - bottom) / RH, (W - left - 16) / (racks * RW + (racks - 1) * GAP));
-    const tw = (racks * RW + (racks - 1) * GAP) * U;
-    const x0 = left + (W - left - 16 - tw) / 2, y0 = top + (H - top - bottom - RH * U) / 2;
-    let o = '<defs><linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>';
-    let n = 0;
-    for (let r = 0; r < racks; r++) {
-      const rx = x0 + r * (RW + GAP) * U, ix = rx + .95 * U, iw = (RW - 1.9) * U, pw = (iw - .9 * U) / 12;
-      o += `<rect class="frame" x="${r1(rx)}" y="${r1(y0)}" width="${r1(RW * U)}" height="${r1(RH * U)}" rx="${r1(.25 * U)}"/>`;
-      for (const ox of [.3, RW - .8]) o += `<rect class="rail" x="${r1(rx + ox * U)}" y="${r1(y0 + .3 * U)}" width="${r1(.5 * U)}" height="${r1(10 * U)}"/>`;
-      o += `<rect class="unit" x="${r1(ix)}" y="${r1(y0 + .35 * U)}" width="${r1(iw)}" height="${r1(.85 * U)}" rx="${r1(.12 * U)}"/>`;
-      for (let p = 0; p < 12; p++) {
-        const px = ix + .45 * U + p * pw;
-        o += `<rect class="port" x="${r1(px)}" y="${r1(y0 + .66 * U)}" width="${r1(pw * .55)}" height="${r1(.3 * U)}"/>`;
-        o += `<rect class="act${p % 4 === 3 ? ' amb' : ''}" style="${blinkStyle()}" x="${r1(px)}" y="${r1(y0 + .47 * U)}" width="${r1(pw * .55)}" height="${r1(Math.max(1.2, .1 * U))}"/>`;
-      }
-      const mh = 1.12 * U, mw = mh * 2.54, g = (iw - 3 * mw) / 4;
-      for (let s = 0; s < 4; s++) {
-        const pl = y0 + 1.3 * U + (s + 1) * 2 * U - .1 * U;
-        o += `<rect class="shelf" x="${r1(ix)}" y="${r1(pl)}" width="${r1(iw)}" height="${r1(.1 * U)}"/>`;
-        for (let k = 0; k < 3; k++, n++) o += mini(ix + g + k * (mw + g), pl - mh, mw, mh, n, q);
-      }
-      const py = y0 + 9.4 * U;
-      o += `<rect class="unit" x="${r1(ix)}" y="${r1(py)}" width="${r1(iw)}" height="${r1(.8 * U)}" rx="${r1(.12 * U)}"/>`;
-      for (let p = 0; p < 8; p++) o += `<circle class="port" cx="${r1(ix + iw * (p + .5) / 8)}" cy="${r1(py + .4 * U)}" r="${r1(.17 * U)}"/>`;
-      o += `<rect class="sweep" style="--h:${r1(8.4 * U)}px" x="${r1(ix)}" y="${r1(y0 + .3 * U)}" width="${r1(iw)}" height="${r1(1.4 * U)}" fill="url(#sw)"/>`;
-    }
-    const key = `你的 ${q.machines} 台`, sub = '曼谷机房';
-    const kx = r1(wide ? 20 : x0), ky = r1(H - 34);
-    o += `<rect class="mine" x="${kx}" y="${r1(ky - 13)}" width="14" height="14" rx="3"/><text class="key" x="${r1(kx + 22)}" y="${ky}">${key}</text><text class="cap" x="${kx}" y="${r1(ky + 22)}">${sub}</text>`;
-    return o;
-  }
 
   function grid(W, H, q, wide) {                      // Mac mini（正面）或代付账号：一格一个，只画你的
     const tx = svg.nextElementSibling, n = q.machines, mac = q.mac;
@@ -681,7 +607,7 @@ const P = (() => {
     if (!W || !H) return;
     seed = 7;
     const {q} = cur, wide = W >= 520;
-    svg.innerHTML = q.k === 'vm' ? rack(W, H, q, wide) : grid(W, H, q, wide);
+    svg.innerHTML = grid(W, H, q, wide);
     prev = q.machines;
   }
 
