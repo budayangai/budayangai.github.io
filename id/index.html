@@ -213,6 +213,7 @@ body{padding-bottom:78px}
 .pv{position:relative;background:#0c0c0b}
 .pv video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#0c0c0b}
 .snd{position:absolute;right:12px;top:12px;min-height:42px;padding:0 16px;border:1.5px solid #111;border-radius:999px;background:var(--y);color:#111;font-weight:700;font-size:14px;cursor:pointer}
+.pv-ctl{position:absolute;right:12px;top:12px;z-index:1;display:flex;gap:8px}.pv-ctl .snd{position:static}
 .pt{display:none}
 .pt .go{display:inline-flex;align-items:center;justify-content:center;width:auto;padding:0 28px;margin:0}
 .pt-go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px}
@@ -432,7 +433,7 @@ addEventListener('DOMContentLoaded', () => {
   <div class="pv">
     <video id="pv" src="/promo-id.mp4?v=1" poster="/promo-id.jpg?v=1" muted autoplay loop playsinline preload="auto" aria-label="Video 30 detik Stasiun Kerja AI Budayang"></video>
     <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('pv');v.removeAttribute('autoplay');v.pause();v.controls=true}</script>
-    <button type="button" class="snd" id="snd" aria-pressed="false">Nyalakan suara</button>
+    <div class="pv-ctl"><button type="button" class="snd" id="ply">Jeda</button><button type="button" class="snd" id="snd" aria-pressed="false">Nyalakan suara</button></div>
   </div>
   <div class="pt">
     <h2>Kenali Budayang dalam 30 detik</h2>
@@ -540,15 +541,21 @@ addEventListener('DOMContentLoaded', () => {
 
 <script id="film-js">
 (() => {
-  const v = document.getElementById('pv'), b = document.getElementById('snd'), sec = document.getElementById('film');
+  const v = document.getElementById('pv'), b = document.getElementById('snd'), sec = document.getElementById('film'), p = document.getElementById('ply');
   if (!v || !b || !sec) return;
+  let held = false;                     // 自己按了暂停（比如停在最后的二维码上扫码）：滚走再回来也不自己接着放
+  const setPly = () => { if (p) p.textContent = v.paused ? 'Putar' : 'Jeda'; };
   const setSnd = on => { v.muted = !on; b.textContent = on ? 'Bisukan' : 'Nyalakan suara'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); };
-  const toggle = () => { if (v.muted) { setSnd(true); v.currentTime = 0; v.play().catch(() => {}); } else setSnd(false); };
+  const toggle = () => { if (v.muted) { held = false; setSnd(true); v.currentTime = 0; v.play().catch(() => {}); } else setSnd(false); };
   b.addEventListener('click', toggle); v.addEventListener('click', toggle);
+  if (p) {
+    p.addEventListener('click', () => { if (v.paused) { held = false; v.play().catch(() => {}); } else { held = true; v.pause(); } });
+    v.addEventListener('play', setPly); v.addEventListener('pause', setPly); setPly();
+  }
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(([e]) => {
       document.body.classList.toggle('promo-on', e.isIntersecting && e.intersectionRatio > 0.35);
-      if (e.isIntersecting) { if (v.autoplay || !v.muted) v.play().catch(() => {}); } else v.pause();
+      if (e.isIntersecting) { if (!held && (v.autoplay || !v.muted)) v.play().catch(() => {}); } else v.pause();
     }, {threshold: [0, 0.35, 0.6]}).observe(sec);
   }
 })();
