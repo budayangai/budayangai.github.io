@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" class="dc" data-theme="dark">
 <head>
-<meta charset="utf-8"><script>(function(){var K='bdy_lang',en=location.pathname.indexOf('/en/')===0,s=null;try{s=localStorage.getItem(K)}catch(e){}var b=/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent);var l=((navigator.languages&&navigator.languages[0])||navigator.language||'zh').toLowerCase();var want=s||(b?null:(l.indexOf('zh')===0?'zh':'en'));if(!en&&want==='en')location.replace('/en'+(location.pathname==='/index.html'?'/':location.pathname)+location.search+location.hash);else if(en&&s==='zh')location.replace((location.pathname.replace(/^\/en(\/index\.html)?/,'')||'/')+location.search+location.hash);document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.lang');if(a)try{localStorage.setItem(K,a.getAttribute('hreflang')==='en'?'en':'zh')}catch(x){}})})();</script><link rel="alternate" hreflang="zh-CN" href="https://budayangai.com/"><link rel="alternate" hreflang="en" href="https://budayangai.com/en/"><link rel="alternate" hreflang="x-default" href="https://budayangai.com/">
+<meta charset="utf-8"><script>(function(){var K='bdy_lang',p=location.pathname,m=p.match(/^\/(en|th|vi|ms|id)(\/|$)/),cur=m?m[1]:'zh',s=null;try{s=localStorage.getItem(K)}catch(e){}if(s&&!/^(zh|en|th|vi|ms|id)$/.test(s))s=null;var b=/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent);var l=((navigator.languages&&navigator.languages[0])||navigator.language||'zh').toLowerCase();var d=/^zh/.test(l)?'zh':/^th/.test(l)?'th':/^vi/.test(l)?'vi':/^ms/.test(l)?'ms':/^(id|in)(-|$)/.test(l)?'id':'en';var want=s||(cur==='zh'&&!b?d:null);if(want&&want!==cur){var f=/faq\.html$/.test(p)?'faq.html':'';location.replace((want==='zh'?'/':'/'+want+'/')+f+location.search+location.hash)}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-lang]');if(a)try{localStorage.setItem(K,a.getAttribute('data-lang'))}catch(x){}var o=document.querySelector('details.lang[open]');if(o&&!o.contains(e.target))o.removeAttribute('open')})})();</script><link rel="alternate" hreflang="zh-CN" href="https://budayangai.com/"><link rel="alternate" hreflang="en" href="https://budayangai.com/en/"><link rel="alternate" hreflang="th" href="https://budayangai.com/th/"><link rel="alternate" hreflang="vi" href="https://budayangai.com/vi/"><link rel="alternate" hreflang="ms" href="https://budayangai.com/ms/"><link rel="alternate" hreflang="id" href="https://budayangai.com/id/"><link rel="alternate" hreflang="x-default" href="https://budayangai.com/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Budayang AI Workstation</title>
 <meta name="description" content="A dedicated Mac mini that keeps your AI agents running 24/7: a Mac mini at a partner host&#39;s home for 169 USDT a month, or 499 USDT with Claude Ultra billing included. Claude Ultra billing only is 399 USDT a month. Paid in USDT.">
@@ -398,7 +398,7 @@ addEventListener('DOMContentLoaded', () => {
 <style>
 .navin>.account-login{display:inline-flex;flex:none;align-items:center;justify-content:center;min-height:40px;padding:0 13px;border:1px solid #ffe600;border-radius:4px;color:#ffe600;font-size:15px;font-weight:650;text-decoration:none;white-space:nowrap}
 .navin>.account-login:hover{background:#ffe600;color:#101315}
-.navin>.account-login:focus-visible{outline:3px solid #ffe600;outline-offset:3px}.navin>.lang{display:inline-flex;flex:none;align-items:center;justify-content:center;min-height:40px;padding:0 11px;margin-left:8px;border:1px solid #34404d;border-radius:4px;color:inherit;font-size:15px;font-weight:650;text-decoration:none;white-space:nowrap}.navin>.lang:hover{border-color:#ffe600;color:#ffe600}.navin>.lang:focus-visible{outline:3px solid #ffe600;outline-offset:3px}@media(max-width:600px){.navin>.lang{margin-left:0;padding:0 9px;min-height:36px}}@media(max-width:420px){.navin{column-gap:10px}}@media(max-width:480px){html[lang=en] .brand .tag{display:none}}
+.navin>.account-login:focus-visible{outline:3px solid #ffe600;outline-offset:3px}.navin>.lang{position:relative;flex:none;margin-left:8px}.navin>.lang>summary{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 11px;border:1px solid #34404d;border-radius:4px;font-size:15px;font-weight:650;white-space:nowrap;cursor:pointer;list-style:none}.navin>.lang>summary::-webkit-details-marker{display:none}.navin>.lang>summary:hover,.navin>.lang[open]>summary{border-color:#ffe600;color:#ffe600}.navin>.lang>summary:focus-visible{outline:3px solid #ffe600;outline-offset:3px}.lang-m{position:absolute;right:0;top:calc(100% + 6px);z-index:20;display:grid;min-width:200px;padding:6px;border:1.5px solid var(--rule);border-radius:8px;background:var(--bg);box-shadow:0 12px 32px rgba(0,0,0,.18)}.lang-m a{display:block;padding:10px 12px;border-radius:5px;color:inherit;font-size:15px;text-decoration:none;white-space:nowrap}.lang-m a:hover,.lang-m a:focus-visible{background:rgba(255,230,0,.18)}.lang-m a[aria-current]{font-weight:700}@media(max-width:600px){.navin>.lang{margin-left:0}.navin>.lang>summary{padding:0 9px;min-height:36px}}@media(max-width:420px){.navin{column-gap:10px}}@media(max-width:480px){html:not([lang=zh-CN]) .brand .tag{display:none}}.navin.nt .brand .tag{display:none}.navin.np>.pill{display:none}@media(min-width:768px){.navin.n2{flex-wrap:wrap;row-gap:0}.navin.n2>.brand{min-height:56px;margin-right:auto}.navin.n2>.links{order:3;flex:1 0 100%;margin-left:0;gap:28px}.navin.n2>.links a{padding:2px 0 12px}}.navin.nw>.links{flex-wrap:wrap;overflow:visible;justify-content:flex-start;column-gap:22px;row-gap:0}.navin.nw>.links a{padding:2px 0 10px}@media(min-width:900px){html .side{top:calc(var(--navh,60px) + 16px)}}
 /* 12-05：四种配套、Mac mini 和代付账号示意图、机主一段 */
 @container (max-width:400px){.o2{grid-template-columns:minmax(0,1fr)}}
 .opt .sp{white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -425,9 +425,21 @@ addEventListener('DOMContentLoaded', () => {
   <a class="brand" href="#pick" aria-label="Budayang AI Workstation"><svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><rect x="1" y="4" width="28" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23.5" cy="10" r="2.2" fill="#ffe600" stroke="currentColor" stroke-width="1"/></svg>Budayang<span class="tag">AI Workstation</span></a>
   <nav class="links" aria-label="Page navigation"><a href="#pick">Configure</a><a href="#connect">Connect</a><a href="#plans">Plans</a><a href="#rules">Accounts &amp; regions</a><a href="#host">Hosts</a><a href="faq.html">FAQ</a></nav>
   <span class="pill"><i class="dot" aria-hidden="true"></i>Mac mini now booking</span>
-  <a class="account-login" href="https://pay.budayangai.com/login?lang=en" referrerpolicy="no-referrer">Log in</a><a class="lang" href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
-</div></header>
+  <a class="account-login" href="https://pay.budayangai.com/login?lang=en" referrerpolicy="no-referrer">Log in</a><details class="lang"><summary aria-label="Language"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M1.6 8h12.8M8 1.4c2 2.2 2 11 0 13.2M8 1.4c-2 2.2-2 11 0 13.2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span lang="en">EN</span></summary><div class="lang-m"><a href="/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文</a><a href="/en/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a><a href="/th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="/vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="/ms/" hreflang="ms" lang="ms" data-lang="ms">Bahasa Melayu</a><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></div></details>
+</div></header><script>(function(){var n=document.querySelector('.navin'),l=n&&n.querySelector('.links'),h=n&&n.parentNode,g=n&&n.querySelector('.lang'),o=n&&n.querySelector('.account-login'),d=document.documentElement,wide=matchMedia('(min-width:768px)');if(!l)return;function over(){return l.scrollWidth>l.clientWidth}function place(){if(over()){if(wide.matches){n.classList.add('np');if(over()){n.classList.remove('np');n.classList.add('n2')}}if(over())n.classList.add('nw')}}function fit(){n.classList.remove('n2','nw','np','nt');place();if(g&&o&&g.getBoundingClientRect().top-o.getBoundingClientRect().top>4){n.classList.remove('n2','nw','np');n.classList.add('nt');place()}var r=Math.ceil(h.getBoundingClientRect().height);d.style.setProperty('--navh',r+'px');d.style.scrollPaddingTop=(r+16)+'px'}fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts){document.fonts.ready.then(fit);if(document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fit)}})();</script>
 <main>
+<section id="film" class="promo" aria-label="30-second film"><div class="promo-in">
+  <div class="pv">
+    <video id="pv" src="/promo-en.mp4?v=2" poster="/promo-en.jpg?v=2" muted autoplay loop playsinline preload="auto" aria-label="Budayang AI Workstation 30-second film"></video>
+    <script>if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.getElementById('pv');v.removeAttribute('autoplay');v.pause();v.controls=true}</script>
+    <button type="button" class="snd" id="snd" aria-pressed="false">Sound on</button>
+  </div>
+  <div class="pt">
+    <h2>Budayang in 30 seconds</h2>
+    <p class="lead">A Mac mini at a partner host&#39;s home, one machine per person, keeps your AI agents running around the clock. If your connection drops, the jobs on the machine keep going.</p>
+    <div class="pt-go"><a class="go" href="#pick">Configure yours</a><a class="pt-faq" href="faq.html">FAQ</a></div>
+  </div>
+</div></section>
 <section id="pick" class="band"><div class="wrap">
   <h1>An AI workstation that&#39;s yours alone</h1>
   <p class="lead">A Mac mini at a partner host&#39;s home, one machine per person, keeps your AI agents running around the clock. If your connection drops, the jobs on the machine keep going. Billed monthly and paid in USDT; send your quote to an advisor to order.</p>
@@ -526,6 +538,21 @@ addEventListener('DOMContentLoaded', () => {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="sheet" id="sheet" hidden><div role="dialog" aria-modal="true" aria-labelledby="sheet-h"><h3 id="sheet-h">Press and hold to select all, then copy and send it to an advisor</h3><textarea id="sheet-t" readonly></textarea><button type="button" class="go" id="sheet-x">Close</button></div></div>
 
+<script id="film-js">
+(() => {
+  const v = document.getElementById('pv'), b = document.getElementById('snd'), sec = document.getElementById('film');
+  if (!v || !b || !sec) return;
+  const setSnd = on => { v.muted = !on; b.textContent = on ? 'Mute' : 'Sound on'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); };
+  const toggle = () => { if (v.muted) { setSnd(true); v.currentTime = 0; v.play().catch(() => {}); } else setSnd(false); };
+  b.addEventListener('click', toggle); v.addEventListener('click', toggle);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      document.body.classList.toggle('promo-on', e.isIntersecting && e.intersectionRatio > 0.35);
+      if (e.isIntersecting) { if (v.autoplay || !v.muted) v.play().catch(() => {}); } else v.pause();
+    }, {threshold: [0, 0.35, 0.6]}).observe(sec);
+  }
+})();
+</script>
 <script id="pricing">
 const P = (() => {
   const PRICE = {macu: 499, mac: 169, ultra: 399};       // 跟后台在卖的三个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
