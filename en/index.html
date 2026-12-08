@@ -445,18 +445,18 @@ addEventListener('DOMContentLoaded', () => {
   </div>
   <div class="pt">
     <h2>Budayang in 30 seconds</h2>
-    <p class="lead">A Mac mini at a partner host&#39;s home, one machine per person, keeps your AI agents running around the clock. If your connection drops, the jobs on the machine keep going.</p>
+    <p class="lead">A Mac mini (all Apple M6) at a partner host&#39;s home, one machine per person, keeps your AI agents running around the clock. If your connection drops, the jobs on the machine keep going.</p>
     <div class="pt-go"><a class="go" href="#pick">Configure yours</a><a class="pt-faq" href="faq.html">FAQ</a></div>
   </div>
 </div></section>
 <section id="pick" class="band"><div class="wrap">
   <h1>An AI workstation that&#39;s yours alone</h1>
-  <p class="lead">A Mac mini at a partner host&#39;s home, one machine per person, keeps your AI agents running around the clock. If your connection drops, the jobs on the machine keep going. Billed monthly and paid in USDT; send your quote to an advisor to order.</p>
+  <p class="lead">A Mac mini (all Apple M6) at a partner host&#39;s home, one machine per person, keeps your AI agents running around the clock. If your connection drops, the jobs on the machine keep going. Billed monthly and paid in USDT; send your quote to an advisor to order.</p>
   <div class="tool">
     <form class="ctl" id="f">
       <fieldset><legend>Plan</legend><div class="opts o2">
-        <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu" checked><span><b>Mac mini + Claude billing</b><small>At a partner host&#39;s home</small><small class="sp">12-core · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">499 USDT / month</small></span></label>
-        <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>At a partner host&#39;s home</small><small class="sp">12-core · 16 GB · 256 GB</small><small>No Claude billing</small><small class="pr">169 USDT / month</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu" checked><span><b>Mac mini + Claude billing</b><small>At a partner host&#39;s home</small><small class="sp">M6 · 12-core · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">499 USDT / month</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>At a partner host&#39;s home</small><small class="sp">M6 · 12-core · 16 GB · 256 GB</small><small>No Claude billing</small><small class="pr">169 USDT / month</small></span></label>
         <label class="opt"><input type="radio" name="device" value="ultra" id="dev-ultra"><span><b>Claude billing only</b><small>No computer</small><small>Use your own computer</small><small>Claude Ultra billing</small><small class="pr">399 USDT / month</small></span></label>
       </div><p class="note" id="plan-note">At a partner host&#39;s home. One machine per person, used only by you. Under Apple&#39;s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.</p></fieldset>
       <fieldset><legend>Quantity</legend>
@@ -506,8 +506,8 @@ addEventListener('DOMContentLoaded', () => {
   <div class="scroll"><table class="plans stack">
     <thead><tr><th>Plan</th><th>Specs</th><th>Best for</th><th class="num">Monthly fee</th></tr></thead>
     <tbody>
-      <tr><td data-l="Plan"><b>Mac mini + Claude billing</b></td><td data-l="Specs">At a partner host&#39;s home, 12-core, 16 GB RAM, 256 GB disk, Claude Ultra billing included</td><td data-l="Best for">Coding and building Apple apps, when you need a Mac and Claude</td><td data-l="Monthly fee" class="num">499 USDT / machine</td></tr>
-      <tr><td data-l="Plan"><b>Mac mini</b></td><td data-l="Specs">At a partner host&#39;s home, 12-core, 16 GB RAM, 256 GB disk, no Claude billing</td><td data-l="Best for">Coding and building Apple apps, paying for Claude yourself</td><td data-l="Monthly fee" class="num">169 USDT / machine</td></tr>
+      <tr><td data-l="Plan"><b>Mac mini + Claude billing</b></td><td data-l="Specs">At a partner host&#39;s home, Apple M6, 12-core, 16 GB RAM, 256 GB disk, Claude Ultra billing included</td><td data-l="Best for">Coding and building Apple apps, when you need a Mac and Claude</td><td data-l="Monthly fee" class="num">499 USDT / machine</td></tr>
+      <tr><td data-l="Plan"><b>Mac mini</b></td><td data-l="Specs">At a partner host&#39;s home, Apple M6, 12-core, 16 GB RAM, 256 GB disk, no Claude billing</td><td data-l="Best for">Coding and building Apple apps, paying for Claude yourself</td><td data-l="Monthly fee" class="num">169 USDT / machine</td></tr>
       <tr><td data-l="Plan"><b>Claude billing only</b></td><td data-l="Specs">Claude Ultra billing, no computer</td><td data-l="Best for">You have a computer and just need Claude Ultra</td><td data-l="Monthly fee" class="num">399 USDT / account</td></tr>
     </tbody>
   </table></div>
@@ -571,8 +571,8 @@ addEventListener('DOMContentLoaded', () => {
 <script id="pricing">
 const P = (() => {
   const PRICE = {macu: 499, mac: 169, ultra: 399};       // 跟后台在卖的三个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
-  const NAME = {macu: 'Mac mini + Claude billing (12-core / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
-    mac: 'Mac mini (12-core / 16 GB RAM / 256 GB disk, no Claude billing)',
+  const NAME = {macu: 'Mac mini + Claude billing (M6 / 12-core / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
+    mac: 'Mac mini (M6 / 12-core / 16 GB RAM / 256 GB disk, no Claude billing)',
     ultra: 'Claude billing only (Claude Ultra billing, no computer)'};
   const UNIT = {macu: ['machine', 'machines'], mac: ['machine', 'machines'], ultra: ['account', 'accounts']};
   const num = n => n.toLocaleString('en-US'), usdt = n => num(n) + ' USDT';
@@ -615,8 +615,8 @@ const P = (() => {
   const QNOTE = {macu: 'Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.',
     mac: 'Claude billing not included; for that, choose “Mac mini + Claude billing”. For more than 20, ask about an enterprise plan.',
     ultra: 'One billing per account. For more than 20 accounts, ask about an enterprise plan.'};
-  const LINE = {macu: 'Mac mini, Claude Ultra billing for one account per machine',
-    mac: 'Mac mini, no Claude billing', ultra: 'Claude Ultra billing, no computer'};
+  const LINE = {macu: 'Mac mini M6, Claude Ultra billing for one account per machine',
+    mac: 'Mac mini M6, no Claude billing', ultra: 'Claude Ultra billing, no computer'};
   const ARIA = {macu: 'Diagram of your Mac mini, in yellow',
     mac: 'Diagram of your Mac mini, in yellow', ultra: 'Diagram of your billed accounts, in yellow'};
 
