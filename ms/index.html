@@ -456,6 +456,7 @@ addEventListener('DOMContentLoaded', () => {
     <form class="ctl" id="f">
       <fieldset><legend>Pakej</legend><div class="opts o2">
         <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu" checked><span><b>Mac mini + pembayaran Claude</b><small>Di rumah pemilik mesin rakan kongsi</small><small class="sp">M6 · 12 teras · 16 GB · 256 GB</small><small>Termasuk pembayaran Claude Ultra</small><small class="pr">499 USDT / bulan</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="macg" id="dev-macg"><span><b>Mac mini + pembayaran Antigravity</b><small>Di rumah pemilik mesin rakan kongsi</small><small class="sp">M6 · 12 teras · 16 GB · 256 GB</small><small>Termasuk pembayaran Google AI Ultra</small><small class="pr">499 USDT / bulan</small></span></label>
         <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>Di rumah pemilik mesin rakan kongsi</small><small class="sp">M6 · 12 teras · 16 GB · 256 GB</small><small>Tidak termasuk pembayaran Claude</small><small class="pr">169 USDT / bulan</small></span></label>
         <label class="opt"><input type="radio" name="device" value="ultra" id="dev-ultra"><span><b>Pembayaran Claude sahaja</b><small>Tanpa komputer</small><small>Gunakan komputer anda sendiri</small><small>Pembayaran Claude Ultra</small><small class="pr">399 USDT / bulan</small></span></label>
         <label class="opt"><input type="radio" name="device" value="agu" id="dev-agu"><span><b>Pembayaran Antigravity</b><small>Tanpa komputer</small><small>Gunakan komputer anda sendiri</small><small>Pembayaran Google AI Ultra</small><small class="pr">399 USDT / bulan</small></span></label>
@@ -503,17 +504,18 @@ addEventListener('DOMContentLoaded', () => {
 </div></section>
 
 <section id="plans" class="band"><div class="wrap">
-  <h2>Empat pakej, semuanya bulanan dan dibayar dalam USDT</h2>
+  <h2>Lima pakej, semuanya bulanan dan dibayar dalam USDT</h2>
   <div class="scroll"><table class="plans stack">
     <thead><tr><th>Pakej</th><th>Spesifikasi</th><th>Sesuai untuk</th><th class="num">Yuran bulanan</th></tr></thead>
     <tbody>
       <tr><td data-l="Pakej"><b>Mac mini + pembayaran Claude</b></td><td data-l="Spesifikasi">Di rumah pemilik mesin rakan kongsi, Apple M6, 12 teras, RAM 16 GB, cakera 256 GB, termasuk pembayaran Claude Ultra</td><td data-l="Sesuai untuk">Menulis kod dan membina aplikasi Apple, perlukan Mac dan juga Claude</td><td data-l="Yuran bulanan" class="num">499 USDT / mesin</td></tr>
+      <tr><td data-l="Pakej"><b>Mac mini + pembayaran Antigravity</b></td><td data-l="Spesifikasi">Di rumah pemilik mesin rakan kongsi, Apple M6, 12 teras, RAM 16 GB, cakera 256 GB, termasuk pembayaran Google AI Ultra</td><td data-l="Sesuai untuk">Menulis kod dan membina aplikasi Apple, perlukan Mac dan juga Antigravity</td><td data-l="Yuran bulanan" class="num">499 USDT / mesin</td></tr>
       <tr><td data-l="Pakej"><b>Mac mini</b></td><td data-l="Spesifikasi">Di rumah pemilik mesin rakan kongsi, Apple M6, 12 teras, RAM 16 GB, cakera 256 GB, tidak termasuk pembayaran Claude</td><td data-l="Sesuai untuk">Menulis kod dan membina aplikasi Apple, bayar Claude sendiri</td><td data-l="Yuran bulanan" class="num">169 USDT / mesin</td></tr>
       <tr><td data-l="Pakej"><b>Pembayaran Claude sahaja</b></td><td data-l="Spesifikasi">Pembayaran Claude Ultra, tanpa komputer</td><td data-l="Sesuai untuk">Sudah ada komputer, hanya perlukan Claude Ultra</td><td data-l="Yuran bulanan" class="num">399 USDT / akaun</td></tr>
       <tr><td data-l="Pakej"><b>Pembayaran Antigravity</b></td><td data-l="Spesifikasi">Pembayaran Google AI Ultra untuk digunakan dalam Antigravity, tanpa komputer</td><td data-l="Sesuai untuk">Sudah ada komputer, menulis kod dalam Google Antigravity</td><td data-l="Yuran bulanan" class="num">399 USDT / akaun</td></tr>
     </tbody>
   </table></div>
-  <p class="note">Pakej Mac mini + pembayaran Claude dan pakej pembayaran Claude sahaja termasuk pembayaran untuk satu akaun Claude Ultra (atas nama pengguna sendiri), cukai dan yuran perkhidmatan pembayaran. Pakej Mac mini sahaja tidak termasuk pembayaran Claude. Pakej pembayaran Antigravity termasuk pembayaran untuk satu akaun Google AI Ultra (juga atas nama pengguna sendiri), cukai dan yuran perkhidmatan pembayaran.</p>
+  <p class="note">Pakej Mac mini + pembayaran Claude dan pakej pembayaran Claude sahaja termasuk pembayaran untuk satu akaun Claude Ultra (atas nama pengguna sendiri), cukai dan yuran perkhidmatan pembayaran. Pakej Mac mini sahaja tidak termasuk pembayaran Claude. Pakej pembayaran Antigravity termasuk pembayaran untuk satu akaun Google AI Ultra (juga atas nama pengguna sendiri), cukai dan yuran perkhidmatan pembayaran. Pakej Mac mini + pembayaran Antigravity termasuk pembayaran untuk satu akaun Google AI Ultra bagi Antigravity.</p>
   <ul class="incl"><li>Akses jauh yang disulitkan dengan RustDesk</li><li>Amaran automatik jika mesin di luar talian</li><li>Sokongan manusia setiap hari, 10:00–22:00 waktu Bangkok</li><li>Pembaikan atau penggantian percuma jika rosak</li><li>Data anda disimpan selama 7 hari selepas sewaan tamat</li></ul>
 </div></section>
 
@@ -572,22 +574,23 @@ addEventListener('DOMContentLoaded', () => {
 </script>
 <script id="pricing">
 const P = (() => {
-  const PRICE = {macu: 499, mac: 169, ultra: 399, agu: 399};       // 跟后台在卖的四个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
-  const NAME = {macu: 'Mac mini + pembayaran Claude (M6 / 12 teras / RAM 16 GB / cakera 256 GB, termasuk pembayaran Claude Ultra)',
+  const PRICE = {macu: 499, macg: 499, mac: 169, ultra: 399, agu: 399};       // 跟后台在卖的五个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
+  const NAME = {macu: 'Mac mini + pembayaran Claude (M6 / 12 teras / RAM 16 GB / cakera 256 GB, termasuk pembayaran Claude Ultra)', macg: 'Mac mini + pembayaran Antigravity (M6 / 12 teras / RAM 16 GB / cakera 256 GB, termasuk pembayaran Google AI Ultra)',
     mac: 'Mac mini (M6 / 12 teras / RAM 16 GB / cakera 256 GB, tidak termasuk pembayaran Claude)',
     ultra: 'Pembayaran Claude sahaja (pembayaran Claude Ultra, tanpa komputer)',
     agu: 'Pembayaran Antigravity (pembayaran Google AI Ultra untuk Antigravity, tanpa komputer)'};
-  const UNIT = {macu: ['mesin', 'mesin'], mac: ['mesin', 'mesin'], ultra: ['akaun', 'akaun'], agu: ['akaun', 'akaun']};
+  const UNIT = {macu: ['mesin', 'mesin'], macg: ['mesin', 'mesin'], mac: ['mesin', 'mesin'], ultra: ['akaun', 'akaun'], agu: ['akaun', 'akaun']};
   const num = n => n.toLocaleString('en-US'), usdt = n => num(n) + ' USDT';
   function quote(c) {
     const k = PRICE[c.k] ? c.k : 'macu', total = PRICE[k] * c.qty;
-    return {k, u: UNIT[k][c.qty === 1 ? 0 : 1], m: 1, unit: PRICE[k], total, perMonth: total, machines: c.qty, mac: k === 'mac' || k === 'macu'};
+    return {k, u: UNIT[k][c.qty === 1 ? 0 : 1], m: 1, unit: PRICE[k], total, perMonth: total, machines: c.qty, mac: k === 'mac' || k === 'macu' || k === 'macg'};
   }
   function planText(c, q) {
     const where = q.mac ? 'Mesin: Mac mini di rumah pemilik mesin rakan kongsi' : null;
     const ultra = q.k === 'mac' ? 'Claude Ultra: pembayaran tidak termasuk'
       : q.k === 'ultra' ? `Claude Ultra: pembayaran untuk ${c.qty} ${q.u} (setiap satu atas nama pengguna sendiri)`
       : q.k === 'agu' ? `Google AI Ultra: pembayaran untuk ${c.qty} ${q.u}, digunakan dalam Antigravity (setiap satu atas nama pengguna sendiri)`
+      : q.k === 'macg' ? 'Google AI Ultra: pembayaran untuk satu akaun bagi setiap mesin (atas nama pengguna sendiri)'
       : 'Claude Ultra: pembayaran untuk satu akaun bagi setiap mesin (atas nama pengguna sendiri)';
     return ['[Sebut harga Stesen Kerja AI Budayang]', `Pakej: ${NAME[q.k]} × ${c.qty} ${q.u}`, where, 'Bayaran: bulanan, dibayar pendahuluan',
       `Yuran bulanan: ${usdt(q.unit)} × ${c.qty} ${q.u} = ${usdt(q.total)}`, ultra, 'Mata wang penyelesaian: USDT',
@@ -613,18 +616,18 @@ const P = (() => {
   const val = n => (f.querySelector(`input[name=${n}]:checked`) || {}).value;
   const clampQty = () => Math.min(20, Math.max(1, parseInt(qtyEl.value, 10) || 1));
   const read = () => ({k: val('device') || 'macu', qty: clampQty()});
-  const NOTE = {macu: 'Di rumah pemilik mesin rakan kongsi. Satu mesin untuk seorang, hanya anda yang menggunakannya. Di bawah lesen macOS Apple, Mac yang disewa hanya boleh digunakan untuk pembangunan perisian: menulis kod, menyusun dan menguji.',
+  const NOTE = {macu: 'Di rumah pemilik mesin rakan kongsi. Satu mesin untuk seorang, hanya anda yang menggunakannya. Di bawah lesen macOS Apple, Mac yang disewa hanya boleh digunakan untuk pembangunan perisian: menulis kod, menyusun dan menguji.', macg: 'Di rumah pemilik mesin rakan kongsi. Satu mesin untuk seorang, hanya anda yang menggunakannya. Di bawah lesen macOS Apple, Mac yang disewa hanya boleh digunakan untuk pembangunan perisian: menulis kod, menyusun dan menguji.',
     mac: 'Di rumah pemilik mesin rakan kongsi. Satu mesin untuk seorang, hanya anda yang menggunakannya. Di bawah lesen macOS Apple, Mac yang disewa hanya boleh digunakan untuk pembangunan perisian: menulis kod, menyusun dan menguji.',
     ultra: 'Tanpa komputer. Akaun Claude anda dibuka dengan e-mel anda sendiri dan atas nama anda; kami membayar yuran rasmi bagi pihak anda setiap bulan dan tidak pernah menyentuh kata laluan anda.',
     agu: 'Tanpa komputer. Akaun Google anda dibuka dengan e-mel anda sendiri dan atas nama anda, dan digunakan dalam Google Antigravity; kami membayar yuran rasmi Google AI Ultra bagi pihak anda setiap bulan dan tidak pernah menyentuh kata laluan anda.'};
-  const QNOTE = {macu: 'Setiap mesin termasuk pembayaran Claude Ultra untuk satu akaun. Lebih daripada 20 mesin, tanya tentang pakej korporat.',
+  const QNOTE = {macu: 'Setiap mesin termasuk pembayaran Claude Ultra untuk satu akaun. Lebih daripada 20 mesin, tanya tentang pakej korporat.', macg: 'Setiap mesin termasuk pembayaran Google AI Ultra untuk satu akaun. Lebih daripada 20 mesin, tanya tentang pakej korporat.',
     mac: 'Tidak termasuk pembayaran Claude; untuk itu, pilih “Mac mini + pembayaran Claude”. Lebih daripada 20 mesin, tanya tentang pakej korporat.',
     ultra: 'Satu pembayaran bagi setiap akaun. Lebih daripada 20 akaun, tanya tentang pakej korporat.',
     agu: 'Satu pembayaran bagi setiap akaun. Lebih daripada 20 akaun, tanya tentang pakej korporat.'};
-  const LINE = {macu: 'Mac mini M6, pembayaran Claude Ultra untuk satu akaun bagi setiap mesin',
+  const LINE = {macu: 'Mac mini M6, pembayaran Claude Ultra untuk satu akaun bagi setiap mesin', macg: 'Mac mini M6, pembayaran Google AI Ultra untuk satu akaun bagi setiap mesin',
     mac: 'Mac mini M6, tidak termasuk pembayaran Claude', ultra: 'Pembayaran Claude Ultra, tanpa komputer',
     agu: 'Pembayaran Google AI Ultra untuk Antigravity, tanpa komputer'};
-  const ARIA = {macu: 'Gambar rajah Mac mini anda, ditanda kuning',
+  const ARIA = {macu: 'Gambar rajah Mac mini anda, ditanda kuning', macg: 'Gambar rajah Mac mini anda, ditanda kuning',
     mac: 'Gambar rajah Mac mini anda, ditanda kuning', ultra: 'Gambar rajah akaun yang kami bayar untuk anda, ditanda kuning',
     agu: 'Gambar rajah akaun yang kami bayar untuk anda, ditanda kuning'};
 

@@ -456,6 +456,7 @@ addEventListener('DOMContentLoaded', () => {
     <form class="ctl" id="f">
       <fieldset><legend>Gói</legend><div class="opts o2">
         <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu" checked><span><b>Mac mini + thanh toán Claude</b><small>Tại nhà chủ máy đối tác</small><small class="sp">M6 · 12 nhân · 16 GB · 256 GB</small><small>Đã gồm thanh toán Claude Ultra</small><small class="pr">499 USDT / tháng</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="macg" id="dev-macg"><span><b>Mac mini + thanh toán Antigravity</b><small>Tại nhà chủ máy đối tác</small><small class="sp">M6 · 12 nhân · 16 GB · 256 GB</small><small>Đã gồm thanh toán Google AI Ultra</small><small class="pr">499 USDT / tháng</small></span></label>
         <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>Tại nhà chủ máy đối tác</small><small class="sp">M6 · 12 nhân · 16 GB · 256 GB</small><small>Không gồm thanh toán Claude</small><small class="pr">169 USDT / tháng</small></span></label>
         <label class="opt"><input type="radio" name="device" value="ultra" id="dev-ultra"><span><b>Chỉ thanh toán Claude</b><small>Không có máy tính</small><small>Dùng máy tính của bạn</small><small>Thanh toán Claude Ultra</small><small class="pr">399 USDT / tháng</small></span></label>
         <label class="opt"><input type="radio" name="device" value="agu" id="dev-agu"><span><b>Thanh toán Antigravity</b><small>Không có máy tính</small><small>Dùng máy tính của bạn</small><small>Thanh toán Google AI Ultra</small><small class="pr">399 USDT / tháng</small></span></label>
@@ -503,17 +504,18 @@ addEventListener('DOMContentLoaded', () => {
 </div></section>
 
 <section id="plans" class="band"><div class="wrap">
-  <h2>Bốn gói, đều trả theo tháng bằng USDT</h2>
+  <h2>Năm gói, đều trả theo tháng bằng USDT</h2>
   <div class="scroll"><table class="plans stack">
     <thead><tr><th>Gói</th><th>Cấu hình</th><th>Phù hợp với</th><th class="num">Phí hằng tháng</th></tr></thead>
     <tbody>
       <tr><td data-l="Gói"><b>Mac mini + thanh toán Claude</b></td><td data-l="Cấu hình">Tại nhà chủ máy đối tác, Apple M6, 12 nhân, RAM 16 GB, ổ cứng 256 GB, đã gồm thanh toán Claude Ultra</td><td data-l="Phù hợp với">Lập trình, làm ứng dụng Apple, cần cả Mac lẫn Claude</td><td data-l="Phí hằng tháng" class="num">499 USDT / máy</td></tr>
+      <tr><td data-l="Gói"><b>Mac mini + thanh toán Antigravity</b></td><td data-l="Cấu hình">Tại nhà chủ máy đối tác, Apple M6, 12 nhân, RAM 16 GB, ổ cứng 256 GB, đã gồm thanh toán Google AI Ultra</td><td data-l="Phù hợp với">Lập trình, làm ứng dụng Apple, cần cả Mac lẫn Antigravity</td><td data-l="Phí hằng tháng" class="num">499 USDT / máy</td></tr>
       <tr><td data-l="Gói"><b>Mac mini</b></td><td data-l="Cấu hình">Tại nhà chủ máy đối tác, Apple M6, 12 nhân, RAM 16 GB, ổ cứng 256 GB, không gồm thanh toán Claude</td><td data-l="Phù hợp với">Lập trình, làm ứng dụng Apple, tự trả tiền Claude</td><td data-l="Phí hằng tháng" class="num">169 USDT / máy</td></tr>
       <tr><td data-l="Gói"><b>Chỉ thanh toán Claude</b></td><td data-l="Cấu hình">Thanh toán Claude Ultra, không có máy tính</td><td data-l="Phù hợp với">Đã có máy tính, chỉ cần Claude Ultra</td><td data-l="Phí hằng tháng" class="num">399 USDT / tài khoản</td></tr>
       <tr><td data-l="Gói"><b>Thanh toán Antigravity</b></td><td data-l="Cấu hình">Thanh toán Google AI Ultra để dùng trong Antigravity, không có máy tính</td><td data-l="Phù hợp với">Đã có máy tính, lập trình bằng Google Antigravity</td><td data-l="Phí hằng tháng" class="num">399 USDT / tài khoản</td></tr>
     </tbody>
   </table></div>
-  <p class="note">Gói Mac mini + thanh toán Claude và gói chỉ thanh toán Claude đã gồm thanh toán cho một tài khoản Claude Ultra (đứng tên chính người dùng), thuế và phí dịch vụ thanh toán hộ. Gói Mac mini riêng không gồm thanh toán Claude. Gói thanh toán Antigravity gồm thanh toán cho một tài khoản Google AI Ultra (cũng đứng tên chính người dùng), thuế và phí dịch vụ thanh toán hộ.</p>
+  <p class="note">Gói Mac mini + thanh toán Claude và gói chỉ thanh toán Claude đã gồm thanh toán cho một tài khoản Claude Ultra (đứng tên chính người dùng), thuế và phí dịch vụ thanh toán hộ. Gói Mac mini riêng không gồm thanh toán Claude. Gói thanh toán Antigravity gồm thanh toán cho một tài khoản Google AI Ultra (cũng đứng tên chính người dùng), thuế và phí dịch vụ thanh toán hộ. Gói Mac mini + thanh toán Antigravity gồm thanh toán cho một tài khoản Google AI Ultra dùng trong Antigravity.</p>
   <ul class="incl"><li>Kết nối từ xa mã hóa bằng RustDesk</li><li>Tự động cảnh báo khi máy mất kết nối</li><li>Hỗ trợ trực tiếp mỗi ngày 10:00–22:00 (giờ Bangkok)</li><li>Hỏng hóc được sửa hoặc đổi máy miễn phí</li><li>Hết hạn thuê, dữ liệu của bạn vẫn được giữ 7 ngày</li></ul>
 </div></section>
 
@@ -572,22 +574,23 @@ addEventListener('DOMContentLoaded', () => {
 </script>
 <script id="pricing">
 const P = (() => {
-  const PRICE = {macu: 499, mac: 169, ultra: 399, agu: 399};       // 跟后台在卖的四个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
-  const NAME = {macu: 'Mac mini + thanh toán Claude (M6 / 12 nhân / RAM 16 GB / ổ cứng 256 GB, đã gồm thanh toán Claude Ultra)',
+  const PRICE = {macu: 499, macg: 499, mac: 169, ultra: 399, agu: 399};       // 跟后台在卖的五个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
+  const NAME = {macu: 'Mac mini + thanh toán Claude (M6 / 12 nhân / RAM 16 GB / ổ cứng 256 GB, đã gồm thanh toán Claude Ultra)', macg: 'Mac mini + thanh toán Antigravity (M6 / 12 nhân / RAM 16 GB / ổ cứng 256 GB, đã gồm thanh toán Google AI Ultra)',
     mac: 'Mac mini (M6 / 12 nhân / RAM 16 GB / ổ cứng 256 GB, không gồm thanh toán Claude)',
     ultra: 'Chỉ thanh toán Claude (thanh toán Claude Ultra, không có máy tính)',
     agu: 'Thanh toán Antigravity (thanh toán Google AI Ultra cho Antigravity, không có máy tính)'};
-  const UNIT = {macu: ['máy', 'máy'], mac: ['máy', 'máy'], ultra: ['tài khoản', 'tài khoản'], agu: ['tài khoản', 'tài khoản']};
+  const UNIT = {macu: ['máy', 'máy'], macg: ['máy', 'máy'], mac: ['máy', 'máy'], ultra: ['tài khoản', 'tài khoản'], agu: ['tài khoản', 'tài khoản']};
   const num = n => n.toLocaleString('en-US'), usdt = n => num(n) + ' USDT';
   function quote(c) {
     const k = PRICE[c.k] ? c.k : 'macu', total = PRICE[k] * c.qty;
-    return {k, u: UNIT[k][c.qty === 1 ? 0 : 1], m: 1, unit: PRICE[k], total, perMonth: total, machines: c.qty, mac: k === 'mac' || k === 'macu'};
+    return {k, u: UNIT[k][c.qty === 1 ? 0 : 1], m: 1, unit: PRICE[k], total, perMonth: total, machines: c.qty, mac: k === 'mac' || k === 'macu' || k === 'macg'};
   }
   function planText(c, q) {
     const where = q.mac ? 'Máy: Mac mini tại nhà chủ máy đối tác' : null;
     const ultra = q.k === 'mac' ? 'Claude Ultra: không gồm thanh toán hộ'
       : q.k === 'ultra' ? `Claude Ultra: thanh toán hộ ${c.qty} ${q.u} (mỗi tài khoản đứng tên chính người dùng)`
       : q.k === 'agu' ? `Google AI Ultra: thanh toán hộ ${c.qty} ${q.u}, dùng trong Antigravity (mỗi tài khoản đứng tên chính người dùng)`
+      : q.k === 'macg' ? 'Google AI Ultra: thanh toán hộ một tài khoản cho mỗi máy (đứng tên chính người dùng)'
       : 'Claude Ultra: thanh toán hộ một tài khoản cho mỗi máy (đứng tên chính người dùng)';
     return ['[Báo giá Máy trạm AI Budayang]', `Gói: ${NAME[q.k]} × ${c.qty} ${q.u}`, where, 'Chu kỳ: theo tháng, trả trước',
       `Phí hằng tháng: ${usdt(q.unit)} × ${c.qty} ${q.u} = ${usdt(q.total)}`, ultra, 'Đồng tiền thanh toán: USDT',
@@ -613,18 +616,18 @@ const P = (() => {
   const val = n => (f.querySelector(`input[name=${n}]:checked`) || {}).value;
   const clampQty = () => Math.min(20, Math.max(1, parseInt(qtyEl.value, 10) || 1));
   const read = () => ({k: val('device') || 'macu', qty: clampQty()});
-  const NOTE = {macu: 'Đặt tại nhà chủ máy đối tác. Mỗi người một máy, chỉ mình bạn dùng. Theo giấy phép macOS của Apple, máy Mac cho thuê chỉ được dùng để phát triển phần mềm: viết mã, biên dịch và kiểm thử.',
+  const NOTE = {macu: 'Đặt tại nhà chủ máy đối tác. Mỗi người một máy, chỉ mình bạn dùng. Theo giấy phép macOS của Apple, máy Mac cho thuê chỉ được dùng để phát triển phần mềm: viết mã, biên dịch và kiểm thử.', macg: 'Đặt tại nhà chủ máy đối tác. Mỗi người một máy, chỉ mình bạn dùng. Theo giấy phép macOS của Apple, máy Mac cho thuê chỉ được dùng để phát triển phần mềm: viết mã, biên dịch và kiểm thử.',
     mac: 'Đặt tại nhà chủ máy đối tác. Mỗi người một máy, chỉ mình bạn dùng. Theo giấy phép macOS của Apple, máy Mac cho thuê chỉ được dùng để phát triển phần mềm: viết mã, biên dịch và kiểm thử.',
     ultra: 'Không gồm máy tính. Tài khoản Claude mở bằng email và đứng tên chính bạn; chúng tôi trả phí chính thức hộ bạn mỗi tháng và không bao giờ đụng đến mật khẩu của bạn.',
     agu: 'Không gồm máy tính. Tài khoản Google mở bằng email và đứng tên chính bạn, dùng trong Google Antigravity; chúng tôi trả phí Google AI Ultra chính thức hộ bạn mỗi tháng và không bao giờ đụng đến mật khẩu của bạn.'};
-  const QNOTE = {macu: 'Mỗi máy gồm thanh toán Claude Ultra cho một tài khoản. Trên 20 máy, hãy hỏi về gói doanh nghiệp.',
+  const QNOTE = {macu: 'Mỗi máy gồm thanh toán Claude Ultra cho một tài khoản. Trên 20 máy, hãy hỏi về gói doanh nghiệp.', macg: 'Mỗi máy gồm thanh toán Google AI Ultra cho một tài khoản. Trên 20 máy, hãy hỏi về gói doanh nghiệp.',
     mac: 'Không gồm thanh toán Claude; nếu cần, hãy chọn “Mac mini + thanh toán Claude”. Trên 20 máy, hãy hỏi về gói doanh nghiệp.',
     ultra: 'Mỗi tài khoản một lần thanh toán hộ. Trên 20 tài khoản, hãy hỏi về gói doanh nghiệp.',
     agu: 'Mỗi tài khoản một lần thanh toán hộ. Trên 20 tài khoản, hãy hỏi về gói doanh nghiệp.'};
-  const LINE = {macu: 'Mac mini M6, thanh toán Claude Ultra cho một tài khoản mỗi máy',
+  const LINE = {macu: 'Mac mini M6, thanh toán Claude Ultra cho một tài khoản mỗi máy', macg: 'Mac mini M6, thanh toán Google AI Ultra cho một tài khoản mỗi máy',
     mac: 'Mac mini M6, không gồm thanh toán Claude', ultra: 'Thanh toán Claude Ultra, không có máy tính',
     agu: 'Thanh toán Google AI Ultra cho Antigravity, không có máy tính'};
-  const ARIA = {macu: 'Sơ đồ Mac mini của bạn, tô màu vàng',
+  const ARIA = {macu: 'Sơ đồ Mac mini của bạn, tô màu vàng', macg: 'Sơ đồ Mac mini của bạn, tô màu vàng',
     mac: 'Sơ đồ Mac mini của bạn, tô màu vàng', ultra: 'Sơ đồ các tài khoản được thanh toán hộ của bạn, tô màu vàng',
     agu: 'Sơ đồ các tài khoản được thanh toán hộ của bạn, tô màu vàng'};
 
