@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://budayangai.com/en/">
 <meta property="og:title" content="Budayang AI Workstation: a dedicated Mac mini that keeps your AI agents running 24/7">
-<meta property="og:description" content="One machine per person, never shared. Mac mini: from 169 USDT a month, or 499 USDT with Claude Ultra billing included. Claude billing only: 399 USDT a month. Paid in USDT.">
+<meta property="og:description" content="One machine per person, never shared. Mac mini: from 169 USDT a month, or 499 USDT with Claude Ultra billing included. Claude billing only or Antigravity billing: 399 USDT a month each. Paid in USDT.">
 <meta property="og:image" content="https://budayangai.com/og-en.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -432,7 +432,7 @@ addEventListener('DOMContentLoaded', () => {
 <body>
 <header class="nav"><div class="navin">
   <a class="brand" href="#pick" aria-label="Budayang AI Workstation"><svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><rect x="1" y="4" width="28" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="23.5" cy="10" r="2.2" fill="#ffe600" stroke="currentColor" stroke-width="1"/></svg>Budayang<span class="tag">AI Workstation</span></a>
-  <nav class="links" aria-label="Page navigation"><a href="#pick">Configure</a><a href="#connect">Connect</a><a href="#plans">Plans</a><a href="#rules">Accounts &amp; regions</a><a href="#host">Hosts</a><a href="faq.html">FAQ</a></nav>
+  <nav class="links" aria-label="Page navigation"><a href="#pick">Configure</a><a href="#connect">Connect</a><a href="#plans">Plans</a><a href="#rules">Accounts &amp; regions</a><a href="#host">Hosts</a><a href="https://pay.budayangai.com/market?lang=en">Night market</a><a href="faq.html">FAQ</a></nav>
   <span class="pill"><i class="dot" aria-hidden="true"></i>Mac mini now booking</span>
   <a class="account-login" href="https://pay.budayangai.com/login?lang=en" referrerpolicy="no-referrer">Log in</a><details class="lang"><summary aria-label="Language"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M1.6 8h12.8M8 1.4c2 2.2 2 11 0 13.2M8 1.4c-2 2.2-2 11 0 13.2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span lang="en">EN</span></summary><div class="lang-m"><a href="/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">中文</a><a href="/en/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a><a href="/th/" hreflang="th" lang="th" data-lang="th">ไทย</a><a href="/vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a><a href="/ms/" hreflang="ms" lang="ms" data-lang="ms">Bahasa Melayu</a><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></div></details>
 </div></header><script>(function(){var n=document.querySelector('.navin'),l=n&&n.querySelector('.links'),h=n&&n.parentNode,g=n&&n.querySelector('.lang'),o=n&&n.querySelector('.account-login'),d=document.documentElement,wide=matchMedia('(min-width:768px)');if(!l)return;function over(){return l.scrollWidth>l.clientWidth}function place(){if(over()){if(wide.matches){n.classList.add('np');if(over()){n.classList.remove('np');n.classList.add('n2')}}if(over())n.classList.add('nw')}}function fit(){n.classList.remove('n2','nw','np','nt');place();if(g&&o&&g.getBoundingClientRect().top-o.getBoundingClientRect().top>4){n.classList.remove('n2','nw','np');n.classList.add('nt');place()}var r=Math.ceil(h.getBoundingClientRect().height);d.style.setProperty('--navh',r+'px');d.style.scrollPaddingTop=(r+16)+'px'}fit();addEventListener('resize',fit);addEventListener('load',fit);if(document.fonts){document.fonts.ready.then(fit);if(document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fit)}})();</script>
@@ -458,6 +458,7 @@ addEventListener('DOMContentLoaded', () => {
         <label class="opt"><input type="radio" name="device" value="macu" id="dev-macu" checked><span><b>Mac mini + Claude billing</b><small>At a partner host&#39;s home</small><small class="sp">M6 · 12-core · 16 GB · 256 GB</small><small>Claude Ultra billing included</small><small class="pr">499 USDT / month</small></span></label>
         <label class="opt"><input type="radio" name="device" value="mac" id="dev-mac"><span><b>Mac mini</b><small>At a partner host&#39;s home</small><small class="sp">M6 · 12-core · 16 GB · 256 GB</small><small>No Claude billing</small><small class="pr">169 USDT / month</small></span></label>
         <label class="opt"><input type="radio" name="device" value="ultra" id="dev-ultra"><span><b>Claude billing only</b><small>No computer</small><small>Use your own computer</small><small>Claude Ultra billing</small><small class="pr">399 USDT / month</small></span></label>
+        <label class="opt"><input type="radio" name="device" value="agu" id="dev-agu"><span><b>Antigravity billing</b><small>No computer</small><small>Use your own computer</small><small>Google AI Ultra billing</small><small class="pr">399 USDT / month</small></span></label>
       </div><p class="note" id="plan-note">At a partner host&#39;s home. One machine per person, used only by you. Under Apple&#39;s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.</p></fieldset>
       <fieldset><legend>Quantity</legend>
         <div class="qty"><button type="button" id="minus" aria-label="Decrease">−</button><input id="qty" type="number" inputmode="numeric" min="1" max="20" value="1" aria-label="Quantity"><button type="button" id="plus" aria-label="Increase">+</button><span id="unit">machine</span></div>
@@ -502,16 +503,17 @@ addEventListener('DOMContentLoaded', () => {
 </div></section>
 
 <section id="plans" class="band"><div class="wrap">
-  <h2>Three plans, all monthly and paid in USDT</h2>
+  <h2>Four plans, all monthly and paid in USDT</h2>
   <div class="scroll"><table class="plans stack">
     <thead><tr><th>Plan</th><th>Specs</th><th>Best for</th><th class="num">Monthly fee</th></tr></thead>
     <tbody>
       <tr><td data-l="Plan"><b>Mac mini + Claude billing</b></td><td data-l="Specs">At a partner host&#39;s home, Apple M6, 12-core, 16 GB RAM, 256 GB disk, Claude Ultra billing included</td><td data-l="Best for">Coding and building Apple apps, when you need a Mac and Claude</td><td data-l="Monthly fee" class="num">499 USDT / machine</td></tr>
       <tr><td data-l="Plan"><b>Mac mini</b></td><td data-l="Specs">At a partner host&#39;s home, Apple M6, 12-core, 16 GB RAM, 256 GB disk, no Claude billing</td><td data-l="Best for">Coding and building Apple apps, paying for Claude yourself</td><td data-l="Monthly fee" class="num">169 USDT / machine</td></tr>
       <tr><td data-l="Plan"><b>Claude billing only</b></td><td data-l="Specs">Claude Ultra billing, no computer</td><td data-l="Best for">You have a computer and just need Claude Ultra</td><td data-l="Monthly fee" class="num">399 USDT / account</td></tr>
+      <tr><td data-l="Plan"><b>Antigravity billing</b></td><td data-l="Specs">Google AI Ultra billing for use in Antigravity, no computer</td><td data-l="Best for">You have a computer and code in Google Antigravity</td><td data-l="Monthly fee" class="num">399 USDT / account</td></tr>
     </tbody>
   </table></div>
-  <p class="note">The Mac mini + Claude billing and Claude billing only plans include billing for one Claude Ultra account (held in the user&#39;s own name), taxes and the billing service fee. The Mac mini plan on its own does not include Claude billing.</p>
+  <p class="note">The Mac mini + Claude billing and Claude billing only plans include billing for one Claude Ultra account (held in the user&#39;s own name), taxes and the billing service fee. The Mac mini plan on its own does not include Claude billing. The Antigravity billing plan includes billing for one Google AI Ultra account, also in the user&#39;s own name, with taxes and the billing service fee.</p>
   <ul class="incl"><li>Encrypted remote access with RustDesk</li><li>Automatic alerts if a machine goes offline</li><li>Human support every day, 10:00–22:00 Bangkok time</li><li>Free repair or replacement if something breaks</li><li>Your data is kept for 7 days after your rental ends</li></ul>
 </div></section>
 
@@ -570,11 +572,12 @@ addEventListener('DOMContentLoaded', () => {
 </script>
 <script id="pricing">
 const P = (() => {
-  const PRICE = {macu: 499, mac: 169, ultra: 399};       // 跟后台在卖的三个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
+  const PRICE = {macu: 499, mac: 169, ultra: 399, agu: 399};       // 跟后台在卖的四个配套一致（USDT / 月）；虚拟电脑 12-07 起不卖了
   const NAME = {macu: 'Mac mini + Claude billing (M6 / 12-core / 16 GB RAM / 256 GB disk, Claude Ultra billing included)',
     mac: 'Mac mini (M6 / 12-core / 16 GB RAM / 256 GB disk, no Claude billing)',
-    ultra: 'Claude billing only (Claude Ultra billing, no computer)'};
-  const UNIT = {macu: ['machine', 'machines'], mac: ['machine', 'machines'], ultra: ['account', 'accounts']};
+    ultra: 'Claude billing only (Claude Ultra billing, no computer)',
+    agu: 'Antigravity billing (Google AI Ultra billing for Antigravity, no computer)'};
+  const UNIT = {macu: ['machine', 'machines'], mac: ['machine', 'machines'], ultra: ['account', 'accounts'], agu: ['account', 'accounts']};
   const num = n => n.toLocaleString('en-US'), usdt = n => num(n) + ' USDT';
   function quote(c) {
     const k = PRICE[c.k] ? c.k : 'macu', total = PRICE[k] * c.qty;
@@ -584,6 +587,7 @@ const P = (() => {
     const where = q.mac ? 'Machine: Mac mini at a partner host\'s home' : null;
     const ultra = q.k === 'mac' ? 'Claude Ultra: billing not included'
       : q.k === 'ultra' ? `Claude Ultra: billing for ${c.qty} ${q.u} (each in the user's own name)`
+      : q.k === 'agu' ? `Google AI Ultra: billing for ${c.qty} ${q.u}, used in Antigravity (each in the user's own name)`
       : 'Claude Ultra: billing for one account per machine (in the user\'s own name)';
     return ['[Budayang AI Workstation quote]', `Plan: ${NAME[q.k]} × ${c.qty} ${q.u}`, where, 'Billing: monthly, paid in advance',
       `Monthly fee: ${usdt(q.unit)} × ${c.qty} ${q.u} = ${usdt(q.total)}`, ultra, 'Settlement currency: USDT',
@@ -611,14 +615,18 @@ const P = (() => {
   const read = () => ({k: val('device') || 'macu', qty: clampQty()});
   const NOTE = {macu: 'At a partner host\'s home. One machine per person, used only by you. Under Apple\'s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.',
     mac: 'At a partner host\'s home. One machine per person, used only by you. Under Apple\'s macOS license, a rented Mac may only be used for software development: coding, compiling and testing.',
-    ultra: 'No computer included. Your Claude account is opened with your own email and held in your name; we pay the official fee for you every month and never touch your password.'};
+    ultra: 'No computer included. Your Claude account is opened with your own email and held in your name; we pay the official fee for you every month and never touch your password.',
+    agu: 'No computer included. Your Google account is opened with your own email and held in your name, and you use it in Google Antigravity; we pay the official Google AI Ultra fee for you every month and never touch your password.'};
   const QNOTE = {macu: 'Each machine includes Claude Ultra billing for one account. For more than 20, ask about an enterprise plan.',
     mac: 'Claude billing not included; for that, choose “Mac mini + Claude billing”. For more than 20, ask about an enterprise plan.',
-    ultra: 'One billing per account. For more than 20 accounts, ask about an enterprise plan.'};
+    ultra: 'One billing per account. For more than 20 accounts, ask about an enterprise plan.',
+    agu: 'One billing per account. For more than 20 accounts, ask about an enterprise plan.'};
   const LINE = {macu: 'Mac mini M6, Claude Ultra billing for one account per machine',
-    mac: 'Mac mini M6, no Claude billing', ultra: 'Claude Ultra billing, no computer'};
+    mac: 'Mac mini M6, no Claude billing', ultra: 'Claude Ultra billing, no computer',
+    agu: 'Google AI Ultra billing for Antigravity, no computer'};
   const ARIA = {macu: 'Diagram of your Mac mini, in yellow',
-    mac: 'Diagram of your Mac mini, in yellow', ultra: 'Diagram of your billed accounts, in yellow'};
+    mac: 'Diagram of your Mac mini, in yellow', ultra: 'Diagram of your billed accounts, in yellow',
+    agu: 'Diagram of your billed accounts, in yellow'};
 
   function grid(W, H, q, wide) {                      // Mac mini（正面）或代付账号：一格一个，只画你的
     const tx = svg.nextElementSibling, n = q.machines, mac = q.mac;
@@ -644,7 +652,7 @@ const P = (() => {
     }
     const kx = r1(wide ? 20 : left), ky = r1(H - 34);
     return o + `<rect class="mine" x="${kx}" y="${r1(ky - 13)}" width="14" height="14" rx="3"/><text class="key" x="${r1(kx + 22)}" y="${ky}">Your ${n} ${q.u}</text>`
-      + `<text class="cap" x="${kx}" y="${r1(ky + 22)}">${mac ? 'At a partner host\'s home' : 'Claude Ultra paid for you monthly'}</text>`;
+      + `<text class="cap" x="${kx}" y="${r1(ky + 22)}">${mac ? 'At a partner host\'s home' : q.k === 'agu' ? 'Google AI Ultra paid for you monthly' : 'Claude Ultra paid for you monthly'}</text>`;
   }
 
   function draw() {
@@ -682,7 +690,7 @@ const P = (() => {
     $('plan-note').textContent = NOTE[q.k];
     $('qty-note').textContent = QNOTE[q.k];
     $('agree-mac').hidden = !q.mac;
-    $('live-t').textContent = q.k === 'ultra' ? 'Paid on time every month' : 'Machines run 24/7';
+    $('live-t').textContent = q.k === 'ultra' || q.k === 'agu' ? 'Paid on time every month' : 'Machines run 24/7';
     svg.setAttribute('aria-label', ARIA[q.k]);
     const rows = [[`Monthly fee ${P.usdt(q.unit)} × ${c.qty} ${q.u} (${LINE[q.k]})`, P.usdt(q.total)]];
     $('lines').innerHTML = rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
